@@ -1,5 +1,5 @@
 {
- "capNhatLuc": "2026-11-29T06:35:35.531Z",
+ "capNhatLuc": "2026-11-30T07:17:23.638Z",
  "soTin": 480,
  "tinMoiLanNay": 16,
  "theoNhom": {
@@ -66,31 +66,45 @@
  ],
  "tin": [
   {
+   "d": "2026-11-30",
+   "src": "Citizens Journal",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Rina Neoh dedicates her WOU doctorate to her salon-owner mother",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON3FPUnRCWnR5a2tSRmxRWjR2TkYxSFFnVnliMlRmOXM1bUQwTVFYaFREbDE1QVgtX1RhWXJ1bUNqVVBROERVNlkweVQxeTk3VDI0OWpOOTNBMzR5TWNfZU9kQzdOTGxRazhOTXV5N1d4Wl96YXJBLWVES0MzTU9sZU0tXzFCREJhVjg0WkV3?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
    "d": "2026-11-29",
-   "src": "This Is Oxfordshire",
+   "src": "QCity Metro",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Black-owned Salon 809 brings Dominican blowouts to NoDa",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmtzWFE2RWVRT2NRSjAwVmw3ZGVSOE9mNzJCRGdfSzZSZWpjRnl4WENkWGtQWkpIVV8yaG9HSC10YmlITGF6LVVfaUxaTEd2MGxWeUNFXzA2SkxCNFRxVmtoWGNzTXl1OVBNZ0VzeVhoU2VaUGtzdW0tMmg1bUNXSTVPek1rSl94NkEweUlTUVJtVmd1MjZvNWxsRUNnQXlGMUE?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-29",
+   "src": "Oxford Mail",
    "hang": "Tổng hợp",
    "g": "nghe",
    "imp": "thap",
    "t": "Oxford hair salon scoops three awards in one night",
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQk1ONEFUeHNEWHhFdkh6V2tkYnBzZUxUQ1dnWVF2TUxYWVhyejg1QjhKcFI5eGpwQkY3aGN1eDY0c3Bac0xFV3ZMZ2NkSEF4VmY3YXZBc3l5M3REbzZLa3Axd2YwVnhMV1RXMjFzM1NoQmh5aUh6dVVJVmpjanVXbzdVajk4NGlLQ2JfM3pQTU5pdk1HN2JKQ0sxUEVhU0l3aWl5dTY4STBLV3NQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "salon"
-   ]
-  },
-  {
-   "d": "2026-11-28",
-   "src": "The Killeen Daily Herald",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "From college classmates to business partners, Cove sisters turn determination into hair salon",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdHhqUEFkaktIQkcxdmRzV1R2MzJKSFZ4NHZWNXAwQVBWRlVyMG54ZGpmdUR0NHM0MnJpazdzQk5LcVFGcGFhSVNvYmY0aEJyV2g2a3p0b3RwbmlxZV9BSEtHQ2NvdzN5N2J6Slo2Vm4zTlVVN1Z2blJ5RkhmYm80VkRSM3JlQnphOGZUQnRtRzl2WDh1ck14Y3BQQ1lHLWlybV9LNThaTnh2Wnp6UW1GVERoR0szbWJBcm5zM1BfVzFRSjI4Y2xPQUtTVXh0b1pRbm4zbmtqdC10RXRPMGZLY0tfX0F3eFU1cUZhTUFnVEx6T3VReHJHOTgyM2VTNEo4NVctWU91YzlyV1RwMWV0Vw?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTZ5bXBLeXBtY1d6RVY1UDM0UDdOQ0dHSUNyaEd2aGEzNjd0TWxlMDdIQklLZUtLeDRsQmNGQjVzcWNIUEhLdkcyUkR4a2h5R3lNM3hVak0zS3ZhWHdsaW1WOHZOalJJanRzTDlsU3JWbWNfOGVYTUUzWkhNNV9XUUpucnY5LWwyTXM0blJYaTNMcjJSWXZMYVZtVVFjN3JwRVFN?oc=5",
    "khongPT": false,
    "khoa": [
     "hair",
@@ -115,6 +129,37 @@
   },
   {
    "d": "2026-11-28",
+   "src": "The Worcester News",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "County salon named among industry's best after double award win",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa3UyLTRqbUFaVlNiUkx3WF9HSXRBN21OU0NLbWl0T0RyS0FiLU9lVTVBSWFJektyZVktc0JZWXdMYm5CdUZNcGVKc3Vrb3pIMGNQbkUwc1FHZ3NuWDAxblBtLWZtbUp2MHlGdDYtSnRhVnpzdW9iLTFXZ1dvazkydTlJMWFvdFE3blZhU0NUZE1qMjh0X241TjNCcHlhN21RYjZzVEllUQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-28",
+   "src": "The Killeen Daily Herald",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "From college classmates to business partners, Cove sisters turn determination into hair salon",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdHhqUEFkaktIQkcxdmRzV1R2MzJKSFZ4NHZWNXAwQVBWRlVyMG54ZGpmdUR0NHM0MnJpazdzQk5LcVFGcGFhSVNvYmY0aEJyV2g2a3p0b3RwbmlxZV9BSEtHQ2NvdzN5N2J6Slo2Vm4zTlVVN1Z2blJ5RkhmYm80VkRSM3JlQnphOGZUQnRtRzl2WDh1ck14Y3BQQ1lHLWlybV9LNThaTnh2Wnp6UW1GVERoR0szbWJBcm5zM1BfVzFRSjI4Y2xPQUtTVXh0b1pRbm4zbmtqdC10RXRPMGZLY0tfX0F3eFU1cUZhTUFnVEx6T3VReHJHOTgyM2VTNEo4NVctWU91YzlyV1RwMWV0Vw?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-28",
    "src": "Laodong.vn",
    "hang": "Tổng hợp",
    "g": "nghe",
@@ -131,17 +176,18 @@
    ]
   },
   {
-   "d": "2026-11-28",
-   "src": "The Worcester News",
+   "d": "2026-11-27",
+   "src": "southwalesguardian.co.uk",
    "hang": "Tổng hợp",
    "g": "nghe",
    "imp": "thap",
-   "t": "County salon named among industry's best after double award win",
+   "t": "Hair salon makes big change just 20 yards from its old home as sisters reunite",
    "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa3UyLTRqbUFaVlNiUkx3WF9HSXRBN21OU0NLbWl0T0RyS0FiLU9lVTVBSWFJektyZVktc0JZWXdMYm5CdUZNcGVKc3Vrb3pIMGNQbkUwc1FHZ3NuWDAxblBtLWZtbUp2MHlGdDYtSnRhVnpzdW9iLTFXZ1dvazkydTlJMWFvdFE3blZhU0NUZE1qMjh0X241TjNCcHlhN21RYjZzVEllUQ?oc=5",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFRmMHNDLWR5dkRabERSZ2hhV1pxZXlxckJaQk5EVkZBLUxPYS1DT283VElvOWFTQlNoRENuYko5RjV4bU03aE5PQUk1X3N3N1ZsWEMxbnJIb3pBUVhJOVZUVjFDT1luNTV1RVZCa3hmQjVGTG5PMGROYy1iUGNxZVFzeUlFMHlUam53SXBaYm44bTNYMVRWbndiSGxTMHN0UzAxNQ?oc=5",
    "khongPT": false,
    "khoa": [
+    "hair",
     "salon"
    ]
   },
@@ -159,22 +205,6 @@
    "khoa": [
     "hair",
     "pricing"
-   ]
-  },
-  {
-   "d": "2026-11-27",
-   "src": "southwalesguardian.co.uk",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Hair salon makes big change just 20 yards from its old home as sisters reunite",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFRmMHNDLWR5dkRabERSZ2hhV1pxZXlxckJaQk5EVkZBLUxPYS1DT283VElvOWFTQlNoRENuYko5RjV4bU03aE5PQUk1X3N3N1ZsWEMxbnJIb3pBUVhJOVZUVjFDT1luNTV1RVZCa3hmQjVGTG5PMGROYy1iUGNxZVFzeUlFMHlUam53SXBaYm44bTNYMVRWbndiSGxTMHN0UzAxNQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "salon"
    ]
   },
   {
@@ -211,22 +241,6 @@
   },
   {
    "d": "2026-11-26",
-   "src": "Behindthechair.com",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Haircut Not Falling Right? Check Hair Condition First",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3I1Yi1ZNUNYMnRkVTJ2YUlUb29Rd19pc3AzY0ZESnRwc2h5Z3dWSG1rUW1CdDJQaGIzdGpzYnYwQmJmbUkzdkYtcUU4dl93dTJZS3JjamozelQzd3FqUEluMHloSnVUSTJQclNBakNMQ2xzSXY5WDJCcDhWQjhWcFczQmN0b3J1Sko2VDY3NA?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "haircut"
-   ]
-  },
-  {
-   "d": "2026-11-26",
    "src": "Cosmetics Business",
    "hang": "Nghề",
    "g": "nghe",
@@ -256,6 +270,22 @@
     "hair",
     "hair care",
     "scalp"
+   ]
+  },
+  {
+   "d": "2026-11-26",
+   "src": "Behindthechair.com",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Haircut Not Falling Right? Check Hair Condition First",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3I1Yi1ZNUNYMnRkVTJ2YUlUb29Rd19pc3AzY0ZESnRwc2h5Z3dWSG1rUW1CdDJQaGIzdGpzYnYwQmJmbUkzdkYtcUU4dl93dTJZS3JjamozelQzd3FqUEluMHloSnVUSTJQclNBakNMQ2xzSXY5WDJCcDhWQjhWcFczQmN0b3J1Sko2VDY3NA?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "haircut"
    ]
   },
   {
@@ -334,6 +364,22 @@
    "khongPT": false,
    "khoa": [
     "barbershop"
+   ]
+  },
+  {
+   "d": "2026-11-25",
+   "src": "SBS 뉴스",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Half-Price Haircuts for Stung Investors? A Hair Salon's Surprising Condition",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZzdITzU0aXczVU1ZSWt0VVZCSExyOTR6c3Z0LVUzdGxOS2RpYlpxNzJUYW85TUlYSVNYX1NkTmZxb3pud29fb3NtS3h2Tnh2Y0VzZmE0NnpHRWk2R1otRXR0eUpwUVFMOXFRTmJn0gFmQVVfeXFMUHpEcFVOeWtCUFVhcTFNQ0ZkbjJidWZmWTQ3aUVPWlh6ZlRObmdvcExNeHZ0QkUwRHJtRVd0MDN5dE1heWplMjBPbFhnY1BYNU4ta3lPazZmWXdRMW5fT0ptcUpMSEtB?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
    ]
   },
   {
@@ -449,6 +495,21 @@
   },
   {
    "d": "2026-11-24",
+   "src": "Business Times of Western Colorado",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "‘Whatever we name it, it’s our salon’",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcTdYc0RPUlRrZVFZZk45a2d2cHNzWHdBcWVpVTlMcTQwSG5IRTlNaWdjSEpaTElYZHB0QmN6ekphbE01ZW92dmZMYmVTWlpOSmdMdW05QjVrUnFoOHFfNGRxcnF4NS1QRTlsOUJFOGE?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-24",
    "src": "Beauty Independent",
    "hang": "Nghề",
    "g": "nghe",
@@ -461,21 +522,6 @@
    "khoa": [
     "hair",
     "curly hair"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "src": "Business Times of Western Colorado",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "‘Whatever we name it, it’s our salon’",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcTdYc0RPUlRrZVFZZk45a2d2cHNzWHdBcWVpVTlMcTQwSG5IRTlNaWdjSEpaTElYZHB0QmN6ekphbE01ZW92dmZMYmVTWlpOSmdMdW05QjVrUnFoOHFfNGRxcnF4NS1QRTlsOUJFOGE?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "salon"
    ]
   },
   {
@@ -534,6 +580,22 @@
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW50SXE1UEhHYXdPbGRCdmZyZGNpM3hLaGZIcGQ0ellHUmhsZmdZQmhJS1NlNVhSRXBoQ0JSQkIwVC01NzEwWDFTWjNXVEFubkNUeDdKcGNBR085akJmT1RQdjU3WmY4dUZsSnR1cE1yZVo4emdJRHpycE95clRSZkdKQS1SaDFoREgxNWdwSm7SAaQBQVVfeXFMTXdBWGNkdDVOWkZPMEtqX3FrWXhsU2N3LWFfX1BjcHpHRW5tVWthR0xETXhFX3lRVk1uSjRiaklCRFU5eFpLYlVjY0N5eC1paUxWOVlvcjJ3Q0k5dEpaX1Y2NWxqTllicWZRMTQzWnJEVTRxSTJLWEFsRmVpVDk2SVBNakk3UnE3Z1p2dVJUczAwZF9zdUtHa1gwNkY0TUJKWFNCREk?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-23",
+   "src": "Pasadena Now",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Pasadena Hair Salon Celebrates Seven Years After Opening Shortly Before Pandemic",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV3NVZThrMFBDVHFYOFRSVjNNSzRPVDdDeEJ1aXdmV3RuTm1PaktvWEVnT0JWakJSakJSWjUwZWtkLWRZSmJ1a1ZkaUR1SGhrVjM0R3VZR1VKalVKdU5CblNkUUpJbHQ1ZDJaQzk3ZU80OFR0c1JJQk9WLVh3UU41OGFESnEzcVZNanR2cWRaVUtLWWlaWWtrRzU2LVAzaGdaWHp6VmtMOU5JdDBqeXpkM0xrRldKM3B1UjJxeVBZTG13eGZ6VHI0Y3J3N3RsT2c?oc=5",
    "khongPT": false,
    "khoa": [
     "hair",
@@ -671,6 +733,21 @@
    "hang": "Nghề",
    "g": "nghe",
    "imp": "thap",
+   "t": "Extension Stylists: Win the Holidays Without Discounting",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHFRUUlKYjdLU3E5QXhvWVZEd09PakxCc0xyQjZwd3ZNSVpYTEhuREdhYjc1SFlET3hJRkhkdlJRSG5oX0FFMHVaYWV6OF81di1DUXpTQUlidUtLdmpMaHRtTzRTMzh1NktrWkJrdjhveVZqUUFaeldRYk50dVk2cFFlZ3I2T05EVk43X0F6QzlVS2N6d1BR?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-21",
+   "src": "American Salon",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
    "t": "Michelle Morton",
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
@@ -693,21 +770,6 @@
    "khongPT": false,
    "khoa": [
     "hair"
-   ]
-  },
-  {
-   "d": "2026-11-21",
-   "src": "American Salon",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Extension Stylists: Win the Holidays Without Discounting",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHFRUUlKYjdLU3E5QXhvWVZEd09PakxCc0xyQjZwd3ZNSVpYTEhuREdhYjc1SFlET3hJRkhkdlJRSG5oX0FFMHVaYWV6OF81di1DUXpTQUlidUtLdmpMaHRtTzRTMzh1NktrWkJrdjhveVZqUUFaeldRYk50dVk2cFFlZ3I2T05EVk43X0F6QzlVS2N6d1BR?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "salon"
    ]
   },
   {
@@ -1090,21 +1152,6 @@
   },
   {
    "d": "2026-11-18",
-   "src": "American Salon",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Katherine Smith",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wazl5QnBKQWZEdmFSd3FRUFptckxoMWloR0FyVTJKSlZMVXdwblFwQU1GUWR6dkx4bFFqNmlfSGR6eGtaZF9PRFFjSWdjakw4Rm9TMldrYUwxcXlRd0Z4N2hR?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "salon"
-   ]
-  },
-  {
-   "d": "2026-11-18",
    "src": "Left Hand Valley Courier",
    "hang": "Tổng hợp",
    "g": "nghe",
@@ -1116,6 +1163,21 @@
    "khongPT": false,
    "khoa": [
     "hair",
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-11-18",
+   "src": "American Salon",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Katherine Smith",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wazl5QnBKQWZEdmFSd3FRUFptckxoMWloR0FyVTJKSlZMVXdwblFwQU1GUWR6dkx4bFFqNmlfSGR6eGtaZF9PRFFjSWdjakw4Rm9TMldrYUwxcXlRd0Z4N2hR?oc=5",
+   "khongPT": false,
+   "khoa": [
     "salon"
    ]
   },
@@ -1898,69 +1960,6 @@
    "khoa": []
   },
   {
-   "d": "2026-11-12",
-   "src": "Harborough Mail",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Hair and beauty salon celebrates 15 years in Market Harborough",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE01ZUYwYzdFNHVKSE9rTml3N3VuM09RSUJNYmF6TVMxZzEtVXpJZzRjWGtLdXBfTXVOZGFUd21PcTlMOHJpSC03bUtNMUtxbHo3bmk5ODY0LVVVUHM2S19jU2VZcEU2TVBLUEFDSHdLSDlsOE5TTHZQSmEwenViM3dYV2sxOVlFU2JqQmRyX3d6RGY4TGtTcms0dlkwU2V3WGE0MnZyQjVMT0lLd05nVk1B?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "salon"
-   ]
-  },
-  {
-   "d": "2026-11-12",
-   "src": "Northwich Guardian",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Award-winning hair and beauty salon opens second location",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1RXTEppSjlNak03TkJYbWM3VlNEZ09LNEs5bmxobXpPRXV2Vmdxa2lMM3plTlUwQzdiZzhSR0YzWUxZN290X0FPTFFscVN1cDdraHZucjJOdi0xdVJfVHZCdW9VTEU4T1BuLWt4V2tucXVYalhmR01VMlEyYWlmejItMFdaSHplOGtTREZobU9GRFRJSnczclBiRDhjWlM2MjFhejBJVzBBZw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "salon"
-   ]
-  },
-  {
-   "d": "2026-11-12",
-   "src": "American Salon",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Low Tech, High Impact: 12 Unplugged Beauty & Wellness Gifts",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVHdqdlNqNTZJNkwtcG1sLXFxS2J3WEVJV3FweEJ5YzNDTlVmTDc5QlVsazlYMHJkNDhiZlVjS25RYkJoZEFNTU1mcXlEUV9OVzBHck9ZYzdsN0NyVU1JWGs1OUo3YWxhdV95aWxUekNVTTc5S1MwVlYtTER3Q3lDZVFxS2d0YndGUjZGYWthQ1pyQkJ6ajZLUkN3?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "salon"
-   ]
-  },
-  {
-   "d": "2026-11-12",
-   "src": "WhatNow",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Holy Wild Plans New Hair Salon in Austin, Texas",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdnNJN0RjbWp4UkktNVE0ZjQ2Rm9oQmxqUzliLVpscTEweUNlaEpSQ0o0WDR2R1lacXpGZEhWbllnSi1HcDhEY1ZjWlJZZUZBNlJsVDYzS2gtYW5xNEFBLU93bFJuMmphRDNET2tWUFRlVjViNlNKX1YxMGdHajBILVl3RUdIVllI?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "salon"
-   ]
-  },
-  {
    "d": "2026-11-29",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
@@ -2124,6 +2123,38 @@
   },
   {
    "d": "2026-11-26",
+   "src": "IndulgExpress",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "WWE star Thea Hail gets emotional as she shaves her head live on TV after alopecia diagnosis",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPREkwZVFxYmk2dUZOSjZYNlNrc1p4LWlZZnFvTTRGbHN1S0YybzIxZ0xuaHRRNDdITlpLSFo1bmFhYnRmMjk1RlZIc1dBdWZDR3dzMHhzcnFnOFR5ek1IbXRIOHpSSTVTOWVHSFlfS2JKdEE4UmMtbFJ4MVpHV2diYWFEcnFuTm5EM0l4elZlajN4dnpfc0FyNzhpajJXVVVBZVhoWGIyeWFLSXdYS0o4OGxHTVdCNEJpeHp5OGY4RVZrdGlWZnpUeW5rRVBZMXdUV1ptUTFoNnrSAeYBQVVfeXFMUEFCcTZFa080OU9IbEZ2NGxsbl9uQUk1TFlYM1Y0WHZhWWdKSW85VTZWNlA5dFl2M3NBX1Y3b0I5c3RQdk5pUlRIS0RrVnFtamdKQUxFZE9oS1FaNUQyQmRWRXEzRnpaQVlCN210aFBkVS03azNtM1JHc0szTy1BN243cjZwYUNVZ25yS3ZkbVlZME52UFNBQWRGXzQ2eTlncGdnNFJPVDBMZWJwcnhaNXlKYUd6M0NjYklKNnRzRi1XaDRva0pRNC16SHFGUW0taTZ6X3NhUVhjdFlqRkRDXzRsak5ocGc?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-26",
+   "src": "Moneycontrol.com",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Can a electronic comb help regrow your hair and treat androgenetic alopecia? Know what scientists in China found",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, alopecia, androgenetic. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVlVyVEVtc0kzdW90d1c2WW9ZblJYQUZ2MndqQnVEbElFdHJIOUkyU0ZNaFhvOUwybEdIZHQyMnlNaWpWYkp0dW1mU3FTS2ZNQWtyaVVMVWhPR25qTjFXQ0VfQkIzMTVqLXhfMGFsanhoVzU1NlIxd1J0MGx2ZEhDRGFiVldoS3RFeDJfeC1XVzNNVFRSTVpycnN6aFhMdHZBQ1VwZlRZcW9udTlHWHRrODlCS1ZMZ3dKZWtjcW1oTFpKNnV3WkNnT29uMDFid2VpS1ZJMXlGenBCNXZJRk9uejV0ZVdyT0VjVU9aM2d1S3J6SmVBZWFULU95SlJ2bVM3Snc?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "alopecia",
+    "androgenetic"
+   ]
+  },
+  {
+   "d": "2026-11-26",
    "src": "Wiley: Journal of the European Academy of Dermatology and Venereology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
@@ -2170,21 +2201,6 @@
   },
   {
    "d": "2026-11-26",
-   "src": "IndulgExpress",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "WWE star Thea Hail gets emotional as she shaves her head live on TV after alopecia diagnosis",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPREkwZVFxYmk2dUZOSjZYNlNrc1p4LWlZZnFvTTRGbHN1S0YybzIxZ0xuaHRRNDdITlpLSFo1bmFhYnRmMjk1RlZIc1dBdWZDR3dzMHhzcnFnOFR5ek1IbXRIOHpSSTVTOWVHSFlfS2JKdEE4UmMtbFJ4MVpHV2diYWFEcnFuTm5EM0l4elZlajN4dnpfc0FyNzhpajJXVVVBZVhoWGIyeWFLSXdYS0o4OGxHTVdCNEJpeHp5OGY4RVZrdGlWZnpUeW5rRVBZMXdUV1ptUTFoNnrSAeYBQVVfeXFMUEFCcTZFa080OU9IbEZ2NGxsbl9uQUk1TFlYM1Y0WHZhWWdKSW85VTZWNlA5dFl2M3NBX1Y3b0I5c3RQdk5pUlRIS0RrVnFtamdKQUxFZE9oS1FaNUQyQmRWRXEzRnpaQVlCN210aFBkVS03azNtM1JHc0szTy1BN243cjZwYUNVZ25yS3ZkbVlZME52UFNBQWRGXzQ2eTlncGdnNFJPVDBMZWJwcnhaNXlKYUd6M0NjYklKNnRzRi1XaDRva0pRNC16SHFGUW0taTZ6X3NhUVhjdFlqRkRDXzRsak5ocGc?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-11-26",
    "src": "Moneycontrol.com",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -2198,6 +2214,21 @@
     "hair",
     "alopecia",
     "androgenetic"
+   ]
+  },
+  {
+   "d": "2026-11-25",
+   "src": "ClutchPoints",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Thea Hail shaves head after Alopecia Areata diagnosis during WWE NXT episode",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbF91a1dwTTFmVl9LRVc1NzdJeGR0VXo3TzFJeWpyU3FXT1pxM2NrUTl3eXlFQllPSEU0di1rUHpRYTF2UVhwNnRTT2JsZnZ2UFBVUFpiV0Q1ZnIyQndwcWN6ZmdZdGE1M09yX3Z3V1JyY1hfMFpZQnc3RF91V09JV1BzWnRfM04xUDl6MjM1d296eGs?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
    ]
   },
   {
@@ -2244,21 +2275,6 @@
    "khongPT": false,
    "khoa": [
     "seborrheic"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "src": "ClutchPoints",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Thea Hail shaves head after Alopecia Areata diagnosis during WWE NXT episode",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbF91a1dwTTFmVl9LRVc1NzdJeGR0VXo3TzFJeWpyU3FXT1pxM2NrUTl3eXlFQllPSEU0di1rUHpRYTF2UVhwNnRTT2JsZnZ2UFBVUFpiV0Q1ZnIyQndwcWN6ZmdZdGE1M09yX3Z3V1JyY1hfMFpZQnc3RF91V09JV1BzWnRfM04xUDl6MjM1d296eGs?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
    ]
   },
   {
@@ -2323,6 +2339,21 @@
   },
   {
    "d": "2026-11-24",
+   "src": "NewBeauty",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Alopecia Areata Treatment: How JAK Inhibitors Work",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16S2tRU0tsVXI3Sm03RVpGblRjLTRXS2ZNNHd4MUtLZEZjUjFHYUJ3TnVzM2FtRURXS0tjZUhoQlQ3V0Jlczc0bUZudkFsU0g0R1BqcTBETUtPWm42a004b2FSTnFoSFhPTXJYcFBYTkJVRnd0YUR2bDRlUQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-24",
    "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
@@ -2337,21 +2368,6 @@
     "randomized",
     "scalp",
     "sebum"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "src": "NewBeauty",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Alopecia Areata Treatment: How JAK Inhibitors Work",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16S2tRU0tsVXI3Sm03RVpGblRjLTRXS2ZNNHd4MUtLZEZjUjFHYUJ3TnVzM2FtRURXS0tjZUhoQlQ3V0Jlczc0bUZudkFsU0g0R1BqcTBETUtPWm42a004b2FSTnFoSFhPTXJYcFBYTkJVRnd0YUR2bDRlUQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
    ]
   },
   {
@@ -2421,21 +2437,6 @@
   },
   {
    "d": "2026-11-20",
-   "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Development and Early Clinical Evaluation of a Combined Laser Hair Removal Protocol for Lightly Pigmented Hair and Fitzpatrick Skin Type VI",
-   "s": "Journal of Cosmetic Dermatology, Volume 25, Issue 11, November 2026.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71317?af=R",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-20",
    "src": "Health Digest",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -2444,6 +2445,21 @@
    "s": "",
    "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV011bTRQWEF3VUZfVkh6OUxiMjIydzJPM1lqRXU1MHpHLVczMHFVMm1SUjd3bGtVTGlvUUM1MkJzQkNvMDlKUlVnd3kxM0U5aVFDVTNieXpSazBfVVVETzdjR0VVMUQ1cUM5SVZCdkxmMWdENUczUGdGTmVZN1JIOUtn?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-11-20",
+   "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Development and Early Clinical Evaluation of a Combined Laser Hair Removal Protocol for Lightly Pigmented Hair and Fitzpatrick Skin Type VI",
+   "s": "Journal of Cosmetic Dermatology, Volume 25, Issue 11, November 2026.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71317?af=R",
    "khongPT": false,
    "khoa": [
     "hair"
@@ -2925,12 +2941,14 @@
    "hang": "Chuyên trang",
    "g": "khoahoc",
    "imp": "thap",
-   "t": "Living With Alopecia Areata: Emotional Toll, Hope, and Trust in Care",
+   "t": "Patient Perspective on Alopecia Areata: Sudden Hair Loss and Delayed Diagnosis",
    "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHJrMkhFVHIxdDBfenN2LTZtNkp2dTdXRG5NMjIta1VobGZGZTNQQ25DQ0JNeXYyb2ZBc0JuNWZGM1pUdnZXU2VjQ2RCZklCT1lHTlJ1MTJYRlV1YXRtSkdzUHZBcUJRRDlJbUpUSGlDTld5UWE0andwNjZTT0ZTSld5VC1hMGxLd2w1Q3F5QjJDRmhvWTRManZJUTY5ZUtCYjhyXzR3?oc=5",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair loss, alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmp6TU5fYVhDTktKY19PZ09rWkZia0JKVzVLUkpienN0VGJSVnpxVTVUQmNNcmtKdFl6TzJQWjdyZXpQY05FX1dkWjU1cW5hNE94a09ndlN3RTM0cFpqWjRVNFprWHZkdUpRdV9uVVFVT3M3NXoyZV95U2FXXzdvWTZYb3hFVUJINWNDVDdsVk9sRDZ5QUxkTW1ZVXdMbTdJdjg5bGpOVVBGYWg0d0V0S2JfRnRfUQ?oc=5",
    "khongPT": false,
    "khoa": [
+    "hair",
+    "hair loss",
     "alopecia"
    ]
   },
@@ -2940,14 +2958,12 @@
    "hang": "Chuyên trang",
    "g": "khoahoc",
    "imp": "thap",
-   "t": "Patient Perspective on Alopecia Areata: Sudden Hair Loss and Delayed Diagnosis",
+   "t": "Living With Alopecia Areata: Emotional Toll, Hope, and Trust in Care",
    "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair loss, alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmp6TU5fYVhDTktKY19PZ09rWkZia0JKVzVLUkpienN0VGJSVnpxVTVUQmNNcmtKdFl6TzJQWjdyZXpQY05FX1dkWjU1cW5hNE94a09ndlN3RTM0cFpqWjRVNFprWHZkdUpRdV9uVVFVT3M3NXoyZV95U2FXXzdvWTZYb3hFVUJINWNDVDdsVk9sRDZ5QUxkTW1ZVXdMbTdJdjg5bGpOVVBGYWg0d0V0S2JfRnRfUQ?oc=5",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHJrMkhFVHIxdDBfenN2LTZtNkp2dTdXRG5NMjIta1VobGZGZTNQQ25DQ0JNeXYyb2ZBc0JuNWZGM1pUdnZXU2VjQ2RCZklCT1lHTlJ1MTJYRlV1YXRtSkdzUHZBcUJRRDlJbUpUSGlDTld5UWE0andwNjZTT0ZTSld5VC1hMGxLd2w1Q3F5QjJDRmhvWTRManZJUTY5ZUtCYjhyXzR3?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "hair loss",
     "alopecia"
    ]
   },
@@ -3156,21 +3172,6 @@
   },
   {
    "d": "2026-11-06",
-   "src": "EBONY Magazine",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Dr. Kari Williams Is Bringing Science, Culture and a New Standard of Care to Black Hair",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEF2cEU3d2t4TXNObzBOVEZ0WWtyR1U3b0dmUU1EeG9uSlJTZGk2YmdaLUpqVDRmTWI1R3U5RUVudlplWWU0MHZNMDdSRUtnX0pBSjdhU2RjdENOMEZGYjJpT2tBSHBUcGt1c1JFOGlBeWlMTmk4OVRLNmo0LWU4NktWc0xydE8xWURGMVRfNmt1ajlJNXRHUWN5TUw1RHhnZWxuLWZXdkFDRGJO?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-06",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
    "g": "khoahoc",
@@ -3182,6 +3183,21 @@
    "khongPT": false,
    "khoa": [
     "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-06",
+   "src": "EBONY Magazine",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Dr. Kari Williams Is Bringing Science, Culture and a New Standard of Care to Black Hair",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEF2cEU3d2t4TXNObzBOVEZ0WWtyR1U3b0dmUU1EeG9uSlJTZGk2YmdaLUpqVDRmTWI1R3U5RUVudlplWWU0MHZNMDdSRUtnX0pBSjdhU2RjdENOMEZGYjJpT2tBSHBUcGt1c1JFOGlBeWlMTmk4OVRLNmo0LWU4NktWc0xydE8xWURGMVRfNmt1ajlJNXRHUWN5TUw1RHhnZWxuLWZXdkFDRGJO?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
    ]
   },
   {
@@ -3473,21 +3489,6 @@
   },
   {
    "d": "2026-11-03",
-   "src": "Wiley: International Journal of Dermatology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Interpreting Keloidal Scarring in Dissecting Cellulitis of the Scalp",
-   "s": "International Journal of Dermatology, EarlyView.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70776?af=R",
-   "khongPT": false,
-   "khoa": [
-    "scalp"
-   ]
-  },
-  {
-   "d": "2026-11-03",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
    "g": "khoahoc",
@@ -3514,6 +3515,21 @@
    "khongPT": false,
    "khoa": [
     "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-03",
+   "src": "Wiley: International Journal of Dermatology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Interpreting Keloidal Scarring in Dissecting Cellulitis of the Scalp",
+   "s": "International Journal of Dermatology, EarlyView.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70776?af=R",
+   "khongPT": false,
+   "khoa": [
+    "scalp"
    ]
   },
   {
@@ -3846,18 +3862,51 @@
    ]
   },
   {
-   "d": "2026-10-26",
-   "src": "Hospital Pharmacy Europe",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
+   "d": "2026-11-30",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
    "imp": "thap",
-   "t": "Baricitinib treatment persistence remains high beyond two years in alopecia areata",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcUwxTUh4eTAyNkxqaHQxM01qbzVyQkFkTU1ZQ2NxOG1PSHBrRlFZSHdtMDc0WlF4V2FkTERjSW9RSExaemRoR2ItZVc2WUs4UTJNdzZwSy1odGlFX1lJU2xDLWh3cVhBeGFuYWZ0eXNGcFJsbXByNUR6d2VUa2tNWmhweE5ZdTJMckhseHVlR2l6SGg5Zm9PRFVsUFYzZWlTc3NPZEprWFBycno3N0dRdDFraVBQU3lBZWt1Z0FtTmtMV0pTejRUWW42LW12MVJ0YXB0cDln?oc=5",
+   "t": "Celebrity-Inspired Hair and Makeup Looks for Every Kind of Holiday Glam",
+   "s": "Festive beauty, from frosty lids and berry lips to undone French rolls and polished waves.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/a74526799/best-celebrity-inspired-holiday-party-beauty-looks-2026/",
    "khongPT": false,
    "khoa": [
-    "alopecia"
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "src": "Medianet News Hub",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "THE SUMMER HAIRCARE RESET: WHY EZZ HAIR FULL SHAMPOO IS PUTTING SCALP CARE FIRST",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, haircare, shampoo. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2d4YWs1alVxaVRNLXJwMk50anBNVXFFejVqQzNmV1E3bHBqREpCS0dSMXh1ZTEzUlpIOEQ0QUNYazl1N0R5Q0lISEhCdU8yaTc4MGxJeEEyMjE3bDY2WDUzUXctcUN4Tm5pd2pyVll2VHNDUWEydzZxV0tBZVQ4c1hnSURibmhJY2g5OFhLWE9mSkQwXzU1aU9UcFRWQlRNUENqRUtFZzFnQTVBMkhrQVhDNDBJeXlUSm1aM3Vha0g4NVpwN0E?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "haircare",
+    "shampoo",
+    "scalp"
+   ]
+  },
+  {
+   "d": "2026-11-29",
+   "src": "Allure",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "56 Best Mature Beauty Black Friday Deals of 2026: Shop Now",
+   "s": "Stock up on skin-plumping, hair-thickening, and glow-boosting favorites.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.allure.com/story/best-mature-beauty-black-friday-deals-11-29-2026",
+   "khongPT": false,
+   "khoa": [
+    "hair"
    ]
   },
   {
@@ -3912,7 +3961,7 @@
    "hang": "Tạp chí",
    "g": "xuhuong",
    "imp": "thap",
-   "t": "The Best Hair Tools to Shop on Sale for Black Friday 2026",
+   "t": "The Best Hair Tools to Shop on Sale for Cyber Monday 2026",
    "s": "You won’t want to miss these markdowns.",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://www.elle.com/beauty/a74455529/the-best-hair-tools-black-friday-2026/",
@@ -3954,33 +4003,18 @@
   },
   {
    "d": "2026-11-27",
-   "src": "Akron Beacon Journal",
+   "src": "El Paso Times",
    "hang": "Tổng hợp",
    "g": "xuhuong",
    "imp": "thap",
    "t": "MODAMODA Highlights Scalp Care as Part of K-Beauty’s Glass Hair Trend",
    "s": "",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGlrZnRmNXRveFJNMnoyRlFNTnJpSzB4OHJuckRDT2x2cVRFanQ0TkpsRERNUjVSRTQ5VjJrVEJuZmlTblRzdkZJeGhXZVVDRDUwdHotblZBYmxpY2lvTTVadXQ3bmsza3RiOGEtQldlbC1ZWHdoVThOY1l1eEdSbmhRS3NHc3BHZW5hTVJROUdRRVhQcVJzU0VnZVZBeGNuOEFDelVpUW8tNDJtdXFvT19SUGtab25qY3dsazFXa3ZGODlV?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzlHcjFvUFdrcDFYTm9USkRiclBaaUxtMzd0SDdjMVZnZ2JORXZEUEN0c24xYzBsME9qODJjb3FnRVVpZE9tX0o0UHdtOXI1RFdGdVVwZ2g2YjlpZnRQQ05aVkpEOHZPQVVMaGt6aUFwTW9reGhXRlZYaDBpU0JGYlFtNnFwdV9xUFRmTkZPZnlpY2o3S2JuNTVla093alBvS0ZJYll3ZjlLYUEtRTgybHhta2J3R0FCRVF3OExZbVBTQQ?oc=5",
    "khongPT": false,
    "khoa": [
     "hair",
     "scalp"
-   ]
-  },
-  {
-   "d": "2026-11-27",
-   "src": "Woman's World",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "3 Best Colors To Wear With Gray or Silver Hair—and 3 That Wash You Out",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXy0zalBlVVBVTU9rR0o2OVQ5VVh6RHZqTGJsYjQ2NXN5cjVQTlRfTVhtVURTTmF5Z3NRY0NlRXpydzl0NUFYR3JjMFJNNW9tY21ScF9MOW1hZXc4cHVBWUtmdnVOTU4zTGhXYmI4bTVyeGJnU3Z4MGVZS25qWDVrNzQ1Yks4TFZRd0V3ZkMzZnltUGM?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
    ]
   },
   {
@@ -3993,6 +4027,21 @@
    "s": "",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGQ0V2xZRHFORHNVUkJtXy1EejZpVERJUXE1T1FJZ2VDdUJsYmFNaWw4YkRjSlFCOTQyWlVYU0lTSnVNWGUwV2NpcE51ZnA4eFhZbXMxVW03S0NRQ25Bd1dhbTR3OU9wRXR3SVl0Xy0xQ1p4WW1uMUJVZWc0T1gyQTROT2Y?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-11-27",
+   "src": "Woman's World",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "3 Best Colors To Wear With Gray or Silver Hair—and 3 That Wash You Out",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXy0zalBlVVBVTU9rR0o2OVQ5VVh6RHZqTGJsYjQ2NXN5cjVQTlRfTVhtVURTTmF5Z3NRY0NlRXpydzl0NUFYR3JjMFJNNW9tY21ScF9MOW1hZXc4cHVBWUtmdnVOTU4zTGhXYmI4bTVyeGJnU3Z4MGVZS25qWDVrNzQ1Yks4TFZRd0V3ZkMzZnltUGM?oc=5",
    "khongPT": false,
    "khoa": [
     "hair"
@@ -4270,10 +4319,10 @@
    "hang": "Tạp chí",
    "g": "xuhuong",
    "imp": "thap",
-   "t": "19 Ways to Make Hair Grow Faster, According to Experts",
+   "t": "Adding Texture to Your Stick-Straight Hair Is as Easy as Trying These 28 Haircuts",
    "s": "",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLNy1QUE80WG9EMmJ2Mjh4TFhhODh0M01LLUlROVNYc1k2RXhTOEJTbm5IVUVUcER3REt3R1Y5YzJOeWVRTnZjMkQtNG8wT2J2SUpYMU4zMG1hTFNRMUtVVGh3YkZVZWJ5a2tHTlhiZ0JhRjlTM1FGQQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNmpmV2RGYUVOdnRjYk4tUTBZZDlQbVVIZ2hwZHhySnRYUXpIeU5MWGo2OUVsYlUta1NlSXl1bnp2SDRSRlhkNHhQTW00LWZxcmw4WWY2RE5NU0QzRXl5Q0Z2UmRDNkZ4Y09zQ2hVSk1iUQ?oc=5",
    "khongPT": false,
    "khoa": [
     "hair"
@@ -4281,18 +4330,17 @@
   },
   {
    "d": "2026-11-22",
-   "src": "Nine.com.au",
-   "hang": "Tổng hợp",
+   "src": "Byrdie",
+   "hang": "Tạp chí",
    "g": "xuhuong",
    "imp": "thap",
-   "t": "‘Royal women not hiding their grey hair has made me slightly more comfortable about mine’",
+   "t": "19 Ways to Make Hair Grow Faster, According to Experts",
    "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, grey hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWno4UWxmMGpjby1sMWdTRHRIZDRWZE9XTHNrM0lWMkFTX2xrNl9scHo1YlpWXzFsX0JxVHFLdjVudDNESFk0Zml1dE02c0tkUkE5bk12TWExeFJydS1LSnFJSl9fUGFfdW13UkxuUENHajgzOGxJSm9iZHh3LS1YLUdyUFFpa1VPRjV4QnZRT0wzanRLM294YXVfU2MyX2xpT3ExRlYtaFFsSFhJTXNQaTU5X3BTWTc4N2ZhYnZuallsY1Vmc2JMR2Q0N3FEcDFUMGZNbTZ0eFRuRHhXTWhWWlZsalAtcThaYVVlZFgwS2ctU21oR2tmeDVJVEFNUQ?oc=5",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLNy1QUE80WG9EMmJ2Mjh4TFhhODh0M01LLUlROVNYc1k2RXhTOEJTbm5IVUVUcER3REt3R1Y5YzJOeWVRTnZjMkQtNG8wT2J2SUpYMU4zMG1hTFNRMUtVVGh3YkZVZWJ5a2tHTlhiZ0JhRjlTM1FGQQ?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "grey hair"
+    "hair"
    ]
   },
   {
@@ -4341,18 +4389,19 @@
    ]
   },
   {
-   "d": "2026-11-22",
-   "src": "Byrdie",
-   "hang": "Tạp chí",
+   "d": "2026-11-21",
+   "src": "Nine.com.au",
+   "hang": "Tổng hợp",
    "g": "xuhuong",
    "imp": "thap",
-   "t": "Adding Texture to Your Stick-Straight Hair Is as Easy as Trying These 28 Haircuts",
+   "t": "‘Royal women not hiding their grey hair has made me slightly more comfortable about mine’",
    "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNmpmV2RGYUVOdnRjYk4tUTBZZDlQbVVIZ2hwZHhySnRYUXpIeU5MWGo2OUVsYlUta1NlSXl1bnp2SDRSRlhkNHhQTW00LWZxcmw4WWY2RE5NU0QzRXl5Q0Z2UmRDNkZ4Y09zQ2hVSk1iUQ?oc=5",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, grey hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWno4UWxmMGpjby1sMWdTRHRIZDRWZE9XTHNrM0lWMkFTX2xrNl9scHo1YlpWXzFsX0JxVHFLdjVudDNESFk0Zml1dE02c0tkUkE5bk12TWExeFJydS1LSnFJSl9fUGFfdW13UkxuUENHajgzOGxJSm9iZHh3LS1YLUdyUFFpa1VPRjV4QnZRT0wzanRLM294YXVfU2MyX2xpT3ExRlYtaFFsSFhJTXNQaTU5X3BTWTc4N2ZhYnZuallsY1Vmc2JMR2Q0N3FEcDFUMGZNbTZ0eFRuRHhXTWhWWlZsalAtcThaYVVlZFgwS2ctU21oR2tmeDVJVEFNUQ?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair"
+    "hair",
+    "grey hair"
    ]
   },
   {
@@ -4577,6 +4626,22 @@
   },
   {
    "d": "2026-11-17",
+   "src": "Byrdie",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "vua",
+   "t": "12 Wavy Hair Tips for Your Most Defined, Healthy Texture Yet",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnS2VMaE5uWEJCVE5LS0pQR1BGdlM5LUt3RERCem1Ua2w2WURuLWtYWThpeXdKOFVrZFV0Z3NKemFZR0trcnVhUTBZc2xSM1ZHMDB1bmZqM1pjYlRWeVE?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "tips"
+   ]
+  },
+  {
+   "d": "2026-11-17",
    "src": "Yahoo",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4603,22 +4668,6 @@
    "khongPT": false,
    "khoa": [
     "hair"
-   ]
-  },
-  {
-   "d": "2026-11-17",
-   "src": "Byrdie",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "vua",
-   "t": "12 Wavy Hair Tips for Your Most Defined, Healthy Texture Yet",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnS2VMaE5uWEJCVE5LS0pQR1BGdlM5LUt3RERCem1Ua2w2WURuLWtYWThpeXdKOFVrZFV0Z3NKemFZR0trcnVhUTBZc2xSM1ZHMDB1bmZqM1pjYlRWeVE?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "tips"
    ]
   },
   {
@@ -5213,6 +5262,21 @@
   },
   {
    "d": "2026-11-11",
+   "src": "Yahoo",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "The “Choppy Rachel Bob” Is the Most Flattering Winter Hair Trend for Fine Hair",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTlBeVlTZFA4Mzg2YjlVaVZaeE5yYVVxX3poSTFKeTcwejZDNTVLQlRTYVY0UG5oN2F1bFlCNExoTWVpb3lTdmVaUXhJeVBqZU1md1EwWXpmTmFZeVcxS2VJN1Vtc21YaHg0MjN0di14S0FRNllPU25JR3c5UF9PTUxEYkRwTXBIOGVPcVFpWkkwejBDSU12Y2NTLXg?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-11-11",
    "src": "ELLE",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -5224,21 +5288,6 @@
    "khongPT": false,
    "khoa": [
     "haircut"
-   ]
-  },
-  {
-   "d": "2026-11-11",
-   "src": "AOL.com",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "The “Choppy Rachel Bob” Is the Most Flattering Winter Hair Trend for Fine Hair",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMW9VenR6eHpVd0ZwS1N2cGI4WlNoemtYWE9CT1Q5ajZOSGJocUZ0bHJjcWdoQUVBTWRtV3dsLUlZSDFDUVdpMk9lNHJxMHFNNThTUlJ3alVrV3hlQXR4amhPOWhTZmxVNU5CWm52RHg2M2RtU0tEZVJHWkNUS0h5TjdfVQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
    ]
   },
   {
@@ -5674,50 +5723,66 @@
    ]
   },
   {
-   "d": "2026-11-08",
-   "src": "Reddit · r/Hair",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
+   "d": "2026-11-29",
+   "src": "스타뉴스",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "Is an undercut normal to do for a bob haircut??",
-   "s": "Hi all! I got my haircut today, a couple inches off. It's a little bit past my ears. At the end of the appt, she told me she did an undercut. It's not shaved, it's just a lot shorter than the rest of my hair, it's weird. I had no idea what this was, and she didn't tell me until after she did it. I'm a little upset because I can't wear my hair up without the hair showing which idk how to fix that? Does this mean it…",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/Hair/comments/1xqlubb/is_an_undercut_normal_to_do_for_a_bob_haircut/",
+   "t": "Park Bo-gum, khai trương chi nhánh 2 salon tóc ngay từ ngày đầu tiên với mồ hôi và nước mắt..\"Muốn kiếm tiền phải làm nhanh\" [Bộ-gum Magical 2][★Tối TView]",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới salon, tóc, salon tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRVF0SGR2cFR2ZW12UENlTUdROFNnU1hWMUVQNFdUNnQ2MWFzSkd1SmJKSDBUYl9CUTd2U09KVldPRVpYR0xObWx3TnRwbDNRUnVIcEpSakNNblVVVl9hR0JvVUpiM2NJbzFvaGJxV05XcENRaHQtZk1pN1VlTzdyaFgyYmk?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "haircut",
-    "tips"
+    "salon",
+    "tóc",
+    "salon tóc"
    ]
   },
   {
-   "d": "2026-11-08",
-   "src": "Reddit · r/Hair",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
+   "d": "2026-11-29",
+   "src": "aFamily",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "Put black highlights in my red hair",
-   "s": "submitted by /u/min1stryx [link] [comments]",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/Hair/comments/1xqixag/put_black_highlights_in_my_red_hair/",
+   "t": "Xu hướng tóc uốn 2027: 10 kiểu sóng mềm, tỉa tầng giúp gương mặt thêm thanh thoát",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEM0T1FpbjhHWC1yRE12UlN5T3JuMXJld0lHenpUT0trVTc0VVQxbGlSbFEtSHpKSHpBaUtzMnRYTHlJb1ZXWTB0MDNFNlRSZmpIODBqcDZqemhySnd0WG50dU0xUzl0d0VlWUkwOFdkMDJsSXktRDluR1NWUmJuSHFpQVQ3NTVTOG1fYk1oSDNobFhUMGpiSFB5TEcyaVZJYnV3aUZ6NU5ScnZEendZdDdSMHJqcDhCSWZieGNB?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair"
+    "tóc"
    ]
   },
   {
-   "d": "2026-11-08",
-   "src": "Reddit · r/femalehairadvice",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
+   "d": "2026-11-29",
+   "src": "Eva.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "French bob. Yes or no?",
-   "s": "Hiii. So, i have problems with my hair. First of all, it's extremely damaged from me nonstop dyeing it for over 5 years now. Second, it's extremely fine and thinning, especially since I have higher than normal testosterone which causes it to fall like crazy. Now, I've been thinking about chopping it off in the near future, but I'm sorta stuck on the style. I've had a blunt bob before, but it honestly aged me and d…",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/femalehairadvice/comments/1xqh71g/french_bob_yes_or_no/",
+   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlhPYzBRWXNHSHU0SWduVU5MVmlzd3VISThKcUkydzFjZVZiWFBwblVER3paLWRGRThiMlJJWldpM01LNnM4QUFyR01IS3VyRENsUFZoR0JDZ2xLRldJbjNkUk5BQ0YwUm5ZRnIxT2FEZTNhcldUaU1YLWJzclZScC1rekZDNFdYa0gyY0pSWlJmSXlsbHRLNVpB?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair"
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-29",
+   "src": "Eva.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "cao",
+   "t": "Phát hiện 7 xoáy tóc kỳ quặc trên đầu con trai, người mẹ vội đưa đi khám, bác sĩ kinh ngạc kết luận",
+   "s": "",
+   "w": "Tin trong nước. Có tín hiệu bằng chứng: bác sĩ. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2wxR1Q5WnRIZGZCM0JaR0xVaWs3VWFQNWdWYk9DQ1ZOQlo3eE1xSno2SkNuQlE5dHktMHZuSWRtTDZGZmFqTUM0WGF2Sm01d0xXMFIxNzc5bm9pdkZTS0dxN1pCaEwweURsNFpwSkNSOEV0UHF1ek9OdWx4QS1IejZPVl9IcDZiZ1FLa3ZvYUQ3R3ppOU5IT3didkw0OHpfQzJyY25tcnNMVXR0OUhPbnBvWnltRmU3dkhPbElfbkNEMHI2M1h5Wm1ubmN3dlF3ajNZ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "bác sĩ",
+    "tóc"
    ]
   },
   {
@@ -5784,22 +5849,6 @@
   },
   {
    "d": "2026-11-28",
-   "src": "Laodong.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Mẹ 2 con từng tan vỡ hôn nhân được chủ tiệm tóc kém 12 tuổi theo đuổi",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, tiệm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzZhS1ppZnNTU0w0Q18xU0ZyV2l1TFBnS1hHOGktbUdtOXhyc3V1TGcwdEU4NVBLWVZCQ2RMcFVLSEplV2tGM09lYUlRUmpWLVBpVFhtZkdqbDZCd2h1emZrUWVCT2NDekg4Ujh3WGdZeFBFaHVDdFlMMkNNdkZtS3dfeVpHdFRIM1EwSURLbjdfYV9DQnR0TTkzZGlzbEFoWDdsSzkwdDEtM0FoWTlLckU5bmFaRmpWbXc?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tiệm tóc"
-   ]
-  },
-  {
-   "d": "2026-11-28",
    "src": "Eva.vn",
    "hang": "Việt Nam",
    "g": "vn",
@@ -5817,17 +5866,18 @@
   },
   {
    "d": "2026-11-28",
-   "src": "Ngôi Sao · Làm đẹp",
+   "src": "Laodong.vn",
    "hang": "Việt Nam",
    "g": "vn",
    "imp": "thap",
-   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
-   "s": "Song Hye Kyo thường chọn những kiểu tóc gọn gàng, mềm mại như bob ôm mặt, uốn cụp giúp diện mạo trẻ trung mà vẫn thanh lịch.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/4-kieu-toc-giup-song-hye-kyo-tre-trung-thanh-lich-o-tuoi-45-5149885.html",
+   "t": "Mẹ 2 con từng tan vỡ hôn nhân được chủ tiệm tóc kém 12 tuổi theo đuổi",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, tiệm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzZhS1ppZnNTU0w0Q18xU0ZyV2l1TFBnS1hHOGktbUdtOXhyc3V1TGcwdEU4NVBLWVZCQ2RMcFVLSEplV2tGM09lYUlRUmpWLVBpVFhtZkdqbDZCd2h1emZrUWVCT2NDekg4Ujh3WGdZeFBFaHVDdFlMMkNNdkZtS3dfeVpHdFRIM1EwSURLbjdfYV9DQnR0TTkzZGlzbEFoWDdsSzkwdDEtM0FoWTlLckU5bmFaRmpWbXc?oc=5",
    "khongPT": false,
    "khoa": [
-    "tóc"
+    "tóc",
+    "tiệm tóc"
    ]
   },
   {
@@ -5879,6 +5929,21 @@
   },
   {
    "d": "2026-11-26",
+   "src": "VTVgo",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Thần tượng đối thần tượng - THE HEROES | Tập 3 | Khắc Hưng \"hói đầu\" khi phân chia 300 triệu cho Erik, JSol, Ali Hoàng Dương,Mỹ Anh",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fLVRrWDhTamVQdnJUMjctTDEzUEJEZEhTT0VaRkc1eGoyQUxqUjVRRHpkM0VJdFFMdTF5RGpWdk4?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hói"
+   ]
+  },
+  {
+   "d": "2026-11-26",
    "src": "Ngôi Sao · Làm đẹp",
    "hang": "Việt Nam",
    "g": "vn",
@@ -5908,21 +5973,6 @@
    "khoa": [
     "thử nghiệm",
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-26",
-   "src": "VTVgo",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Thần tượng đối thần tượng - THE HEROES | Tập 3 | Khắc Hưng \"hói đầu\" khi phân chia 300 triệu cho Erik, JSol, Ali Hoàng Dương,Mỹ Anh",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fLVRrWDhTamVQdnJUMjctTDEzUEJEZEhTT0VaRkc1eGoyQUxqUjVRRHpkM0VJdFFMdTF5RGpWdk4?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hói"
    ]
   },
   {
@@ -5958,7 +6008,7 @@
   },
   {
    "d": "2026-11-25",
-   "src": "Tuổi Trẻ",
+   "src": "Báo Tuổi Trẻ",
    "hang": "Việt Nam",
    "g": "vn",
    "imp": "vua",
@@ -5971,6 +6021,21 @@
     "tóc",
     "chăm sóc tóc",
     "thương hiệu"
+   ]
+  },
+  {
+   "d": "2026-11-25",
+   "src": "andora.com.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "18 màu tóc đẹp nhất năm 2026 cho phái nữ đang HOT TREND",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nN1RiWXdPek1YWTFRb1dmSmx6NW91ZzN4dDVkVkVRaEU2QnZYWURiRE96YzBjbG44aFZuZXBqaWdqOWs4bDJXRWFROUNXWS1U?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -6166,21 +6231,6 @@
   },
   {
    "d": "2026-11-21",
-   "src": "Harper's Bazaar Việt Nam",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Bích Phương, Mỹ Mỹ, Juky San và kiểu tóc Jellyfish: Các biến tấu đẹp cho nữ",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXA4cFRmZFo1bHhUeTF2M21SOW9WblN1MVNMQkxVZ1MwdlhHc1ppb1B1ZDdMZUk4M29XZWRDOEw3R1lEcFA4alBMdWtoZXBaSEZCem5lSkFwU25ib2cwMlRHUHBGNG1scUFqR3pHRFZueW9HSmxIQXh4VGlrN2pXWDdMMDUzX194?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-21",
    "src": "VTVgo",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6193,6 +6243,21 @@
    "khoa": [
     "tóc",
     "rụng tóc"
+   ]
+  },
+  {
+   "d": "2026-11-21",
+   "src": "Harper's Bazaar Việt Nam",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Bích Phương, Mỹ Mỹ, Juky San và kiểu tóc Jellyfish: Các biến tấu đẹp cho nữ",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXA4cFRmZFo1bHhUeTF2M21SOW9WblN1MVNMQkxVZ1MwdlhHc1ppb1B1ZDdMZUk4M29XZWRDOEw3R1lEcFA4alBMdWtoZXBaSEZCem5lSkFwU25ib2cwMlRHUHBGNG1scUFqR3pHRFZueW9HSmxIQXh4VGlrN2pXWDdMMDUzX194?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -6244,37 +6309,6 @@
   },
   {
    "d": "2026-11-20",
-   "src": "andora.com.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "18 màu tóc đẹp nhất năm 2026 cho phái nữ đang HOT TREND",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nN1RiWXdPek1YWTFRb1dmSmx6NW91ZzN4dDVkVkVRaEU2QnZYWURiRE96YzBjbG44aFZuZXBqaWdqOWs4bDJXRWFROUNXWS1U?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-20",
-   "src": "Eva.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Nữ tiếp viên hàng không đăng quang Hoa hậu Việt Nam, tuổi 50 có gu thanh lịch, để tóc bạc tự nhiên đầy cuốn hút",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSF9Zd3lFXzRwdi1JbndzeHp2VXgxMXpndzV0eEdNcTZIcl9RSEhLaFZCR0gzQVNLcnFybXdSVm1JMWdBU2Nhc3ZyVGpTY2F3UWp5N1ozNGh4X1Q1LWwySkRIVjJSV0N0ME5Qc3dLcHJKbTNUd3ZncUwycFpzQ0Vmb2RjZUIzcUpOY3FBcmNYeG80S3B4dkhvR3l0YXRrQldMeTRjSFRuUmlMMFk1a21Cem5fYWI1eW9ReUl3TkYzVHN6NjBQVVRYbm5qc3BlVXpXcXZORklsT1Q3MTNUaHVid1RXNHZNdw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
-   ]
-  },
-  {
-   "d": "2026-11-20",
    "src": "VTVgo",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6310,21 +6344,6 @@
   },
   {
    "d": "2026-11-20",
-   "src": "CafeBiz",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Miếng khăn 6 tệ (khoảng 24.000 đồng) đang làm lung lay “đế chế” 100 triệu chai dầu gội khô ở Trung Quốc",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới dầu gội. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHYza2NqSm5hcDRGLTY3Y2Z6ZFEtNlktNjNnazI4Q0dBVFlPRVVFRXRIaDNmVDZCR0p2TmZDS3BWTWVhQVhYOGVuak5fUFJTdDFrUDdmSUc1RXNMM2xrUmt2a0ZzS21PaERJb01tcDN5UUM0aVByYktrNWJ3WFRlVkVJaWRYd0M3blk5OWU4MXd2ZzQxNWRtU2xacGU0QTNZYndhNENFd3htTlc4TnJrMDZOcEJMcDE1NEx2cG5YcC1wU3VMU08tQ2dBaFZqVmlDY1gyQVRn?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "dầu gội"
-   ]
-  },
-  {
-   "d": "2026-11-20",
    "src": "Phụ nữ Mới",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6333,6 +6352,37 @@
    "s": "",
    "w": "Tin trong nước. Liên quan tới dầu gội. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeXhZTnU0Zlh2aVVlbHdFei1jWGdza2I2b2lzMklMTkhUMW5yNUJBS205ZmtsbGRoV3ExRnNmczZtMS1yM0FZUW1RS1d3Q3U2N0lHNkFZUWloaC1kTnFJdkZGUk9ZeExCNk1XMkwtem1TSWJvMjJVaGtQUDJxQW9icFZxTk9jVDBPLTYwOE9lY2tzYWlFLUdQZTlSR2oySzl5VXEwUFlJNDBWWXhJcXoweTEzbTMtSFl2aHluSmJlSEN3SGhzUWRFS1Q0bmxnaS0w?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "dầu gội"
+   ]
+  },
+  {
+   "d": "2026-11-20",
+   "src": "Eva.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Nữ tiếp viên hàng không đăng quang Hoa hậu Việt Nam, tuổi 50 có gu thanh lịch, để tóc bạc tự nhiên đầy cuốn hút",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSF9Zd3lFXzRwdi1JbndzeHp2VXgxMXpndzV0eEdNcTZIcl9RSEhLaFZCR0gzQVNLcnFybXdSVm1JMWdBU2Nhc3ZyVGpTY2F3UWp5N1ozNGh4X1Q1LWwySkRIVjJSV0N0ME5Qc3dLcHJKbTNUd3ZncUwycFpzQ0Vmb2RjZUIzcUpOY3FBcmNYeG80S3B4dkhvR3l0YXRrQldMeTRjSFRuUmlMMFk1a21Cem5fYWI1eW9ReUl3TkYzVHN6NjBQVVRYbm5qc3BlVXpXcXZORklsT1Q3MTNUaHVid1RXNHZNdw?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tóc bạc"
+   ]
+  },
+  {
+   "d": "2026-11-20",
+   "src": "CafeBiz",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Miếng khăn 6 tệ (khoảng 24.000 đồng) đang làm lung lay “đế chế” 100 triệu chai dầu gội khô ở Trung Quốc",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới dầu gội. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHYza2NqSm5hcDRGLTY3Y2Z6ZFEtNlktNjNnazI4Q0dBVFlPRVVFRXRIaDNmVDZCR0p2TmZDS3BWTWVhQVhYOGVuak5fUFJTdDFrUDdmSUc1RXNMM2xrUmt2a0ZzS21PaERJb01tcDN5UUM0aVByYktrNWJ3WFRlVkVJaWRYd0M3blk5OWU4MXd2ZzQxNWRtU2xacGU0QTNZYndhNENFd3htTlc4TnJrMDZOcEJMcDE1NEx2cG5YcC1wU3VMU08tQ2dBaFZqVmlDY1gyQVRn?oc=5",
    "khongPT": false,
    "khoa": [
     "dầu gội"
@@ -6432,21 +6482,6 @@
   },
   {
    "d": "2026-11-18",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Châu Huệ Mẫn gần 40 năm gắn bó với mái tóc đen dài",
-   "s": "Mái tóc đen dài, buông mềm cùng phần mái ngang là hình ảnh quen thuộc của Châu Huệ Mẫn từ những năm đầu sự nghiệp.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/chau-hue-man-gan-40-nam-gan-bo-voi-mai-toc-den-dai-5146055.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-18",
    "src": "aFamily",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6459,6 +6494,21 @@
    "khoa": [
     "tóc",
     "rụng tóc"
+   ]
+  },
+  {
+   "d": "2026-11-18",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Châu Huệ Mẫn gần 40 năm gắn bó với mái tóc đen dài",
+   "s": "Mái tóc đen dài, buông mềm cùng phần mái ngang là hình ảnh quen thuộc của Châu Huệ Mẫn từ những năm đầu sự nghiệp.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/chau-hue-man-gan-40-nam-gan-bo-voi-mai-toc-den-dai-5146055.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -6525,6 +6575,23 @@
   },
   {
    "d": "2026-11-17",
+   "src": "VTVgo",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "cao",
+   "t": "Bác sĩ của bạn | Giải pháp khoa học mới giúp ngăn ngừa rụng tóc",
+   "s": "",
+   "w": "Tin trong nước. Có tín hiệu bằng chứng: bác sĩ. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE12TzJGYXlsM1BnRjJ0RXBRUVVHZEJfSGFNa1Jsczc1VlFkRUw0RTc0WlZYaEdLaDJpd0l3cHA1OWY?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "bác sĩ",
+    "tóc",
+    "rụng tóc"
+   ]
+  },
+  {
+   "d": "2026-11-17",
    "src": "Vietnam.vn",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6555,23 +6622,6 @@
     "bác sĩ",
     "gội đầu",
     "da đầu"
-   ]
-  },
-  {
-   "d": "2026-11-17",
-   "src": "VTVgo",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "cao",
-   "t": "Bác sĩ của bạn | Giải pháp khoa học mới giúp ngăn ngừa rụng tóc",
-   "s": "",
-   "w": "Tin trong nước. Có tín hiệu bằng chứng: bác sĩ. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE12TzJGYXlsM1BnRjJ0RXBRUVVHZEJfSGFNa1Jsczc1VlFkRUw0RTc0WlZYaEdLaDJpd0l3cHA1OWY?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "bác sĩ",
-    "tóc",
-    "rụng tóc"
    ]
   },
   {
@@ -6666,38 +6716,6 @@
   },
   {
    "d": "2026-11-13",
-   "src": "Nghệ An 24h",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Tiệm tóc bị cõi mạng chỉ trích vì lạm dụng content gợi cảm câu tương tác",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, tiệm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3VXcEhDXzFhUFNKTXI2UmstSEkybUpFd3IxUGFSc3ZJR2JQTktWaVR3RWU2eUNsT3V1V1BHc1Y0RkhZZVhqXzh4MVRaMURVVDdmS0lGdmt1cmdVd3B0V19lbWZ0dnZiU0JIWlM5YWF3b1k1b2ljUnp5VDh4SjZHSHJndERDLWFTYUhoM1RFbWE4SUUwdU5kNE9hNGRTUmpPREd6MjE3U1BCUQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tiệm tóc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Ba màu nhuộm hợp mùa lạnh, giúp giấu nhẹm tóc bạc",
-   "s": "Tóc nhuộm highlight hay các gam màu nâu đều phù hợp nhuộm khi thời tiết chuyển lạnh vừa giúp diện mạo thêm mới mẻ vừa hạn chế tóc bạc lộ rõ.",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/ba-mau-nhuom-hop-mua-lanh-giup-giau-nhem-toc-bac-5144191.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
    "src": "Bệnh viện Đa khoa Tâm Anh",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6724,6 +6742,38 @@
    "khongPT": false,
    "khoa": [
     "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-13",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Ba màu nhuộm hợp mùa lạnh, giúp giấu nhẹm tóc bạc",
+   "s": "Tóc nhuộm highlight hay các gam màu nâu đều phù hợp nhuộm khi thời tiết chuyển lạnh vừa giúp diện mạo thêm mới mẻ vừa hạn chế tóc bạc lộ rõ.",
+   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/ba-mau-nhuom-hop-mua-lanh-giup-giau-nhem-toc-bac-5144191.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tóc bạc"
+   ]
+  },
+  {
+   "d": "2026-11-13",
+   "src": "Nghệ An 24h",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Tiệm tóc bị cõi mạng chỉ trích vì lạm dụng content gợi cảm câu tương tác",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, tiệm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3VXcEhDXzFhUFNKTXI2UmstSEkybUpFd3IxUGFSc3ZJR2JQTktWaVR3RWU2eUNsT3V1V1BHc1Y0RkhZZVhqXzh4MVRaMURVVDdmS0lGdmt1cmdVd3B0V19lbWZ0dnZiU0JIWlM5YWF3b1k1b2ljUnp5VDh4SjZHSHJndERDLWFTYUhoM1RFbWE4SUUwdU5kNE9hNGRTUmpPREd6MjE3U1BCUQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tiệm tóc"
    ]
   },
   {
@@ -6760,21 +6810,6 @@
   },
   {
    "d": "2026-11-12",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Kiểu tóc ‘quốc dân’ đi đâu cũng hợp của Tăng Thanh Hà",
-   "s": "Tăng Thanh Hà ưu ái kiểu tóc buộc đuôi ngựa đơn giản, gọn gàng nhưng không kém phần thanh lịch, phù hợp từ dạo phố đến những sự kiện trang trọng.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/kieu-toc-quoc-dan-di-dau-cung-hop-cua-tang-thanh-ha-5143370.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-12",
    "src": "Báo Sức khỏe & Đời sống",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6804,6 +6839,21 @@
    "khoa": [
     "tóc",
     "dầu gội"
+   ]
+  },
+  {
+   "d": "2026-11-12",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Kiểu tóc ‘quốc dân’ đi đâu cũng hợp của Tăng Thanh Hà",
+   "s": "Tăng Thanh Hà ưu ái kiểu tóc buộc đuôi ngựa đơn giản, gọn gàng nhưng không kém phần thanh lịch, phù hợp từ dạo phố đến những sự kiện trang trọng.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/kieu-toc-quoc-dan-di-dau-cung-hop-cua-tang-thanh-ha-5143370.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -6920,18 +6970,19 @@
   },
   {
    "d": "2026-11-10",
-   "src": "Style Republik",
+   "src": "VTC News",
    "hang": "Việt Nam",
    "g": "vn",
-   "imp": "thap",
-   "t": "Nghệ thuật tạo mẫu tóc qua lăng kính Davines Hair Show 2026",
+   "imp": "vua",
+   "t": "Jennyhouse - thương hiệu chăm sóc tóc sao Hàn yêu thích có mặt tại Việt Nam",
    "s": "",
-   "w": "Tin trong nước. Liên quan tới hair, tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pODZoMnU3Q0VJb0ZMT0ktMUs0SGx6SUs5NVA1SERTYTZwYjdqQkVXU2ctNHFiMDFIMzhuR0JVZC1fbzQwYTBkYnR0bExMZWxJY05yemc3ZHZzUmNLY3BUVVBZWDk4M2xLMXUwZDB2SzVHX0tDNDN2VGpEd0ZXbHM?oc=5",
+   "w": "Tin trong nước. Liên quan tới tóc, chăm sóc tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHF2cXA0dy10d3JUeWZYVkdicTFfajQzN01kUEFxLWc1MTdsbFNHdG1Gd1JDc3VSWS1VWkhZVmNlb3N4Ukg0RTN1bjl4dVNBdFpZLS1QMG9PVGFpc3RiWnRKNGtGTjdsckwyaXdiQWRjZUJTT1NXQlVNTFAzUWE1Y2QxTVN1Vms0UVFiR2t1RTNRdEdPR3AtZU9JTy00Ni1zLU83dU02U3gyRjg?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "tóc"
+    "tóc",
+    "chăm sóc tóc",
+    "thương hiệu"
    ]
   },
   {
@@ -6951,19 +7002,18 @@
   },
   {
    "d": "2026-11-10",
-   "src": "VTC News",
+   "src": "Style Republik",
    "hang": "Việt Nam",
    "g": "vn",
-   "imp": "vua",
-   "t": "Jennyhouse - thương hiệu chăm sóc tóc sao Hàn yêu thích có mặt tại Việt Nam",
+   "imp": "thap",
+   "t": "Nghệ thuật tạo mẫu tóc qua lăng kính Davines Hair Show 2026",
    "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, chăm sóc tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHF2cXA0dy10d3JUeWZYVkdicTFfajQzN01kUEFxLWc1MTdsbFNHdG1Gd1JDc3VSWS1VWkhZVmNlb3N4Ukg0RTN1bjl4dVNBdFpZLS1QMG9PVGFpc3RiWnRKNGtGTjdsckwyaXdiQWRjZUJTT1NXQlVNTFAzUWE1Y2QxTVN1Vms0UVFiR2t1RTNRdEdPR3AtZU9JTy00Ni1zLU83dU02U3gyRjg?oc=5",
+   "w": "Tin trong nước. Liên quan tới hair, tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pODZoMnU3Q0VJb0ZMT0ktMUs0SGx6SUs5NVA1SERTYTZwYjdqQkVXU2ctNHFiMDFIMzhuR0JVZC1fbzQwYTBkYnR0bExMZWxJY05yemc3ZHZzUmNLY3BUVVBZWDk4M2xLMXUwZDB2SzVHX0tDNDN2VGpEd0ZXbHM?oc=5",
    "khongPT": false,
    "khoa": [
-    "tóc",
-    "chăm sóc tóc",
-    "thương hiệu"
+    "hair",
+    "tóc"
    ]
   },
   {
@@ -7438,6 +7488,22 @@
   },
   {
    "d": "2026-11-03",
+   "src": "Kenh14.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Món nước dưỡng tóc bí mật trong tủ lạnh của G-Dragon (BIGBANG)",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, dưỡng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemJhY1lpUXFSVV9HUjJrdlQyT1NzU0QtRnRHektUYzZGREZnYkJJdElSdU9JNmV3bk9aRFQwSzBTeUxDMTNfRFF5dl8tZG1mWUJZTDJ5SGtUWEhpc2hKUFd0X1pMY0ludFRJaXZiZHp0Y0FxQ1djUXVodThqTjB0ZVN3cTFqSWx3ekgwaXJvWGZPSklPaERBR0NIQ1h4OHQxOEhJ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "dưỡng tóc"
+   ]
+  },
+  {
+   "d": "2026-11-03",
    "src": "Eva.vn",
    "hang": "Việt Nam",
    "g": "vn",
@@ -7449,22 +7515,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-03",
-   "src": "SOHA",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Món nước dưỡng tóc bí mật trong tủ lạnh của G-Dragon (BIGBANG)",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, dưỡng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFFoYnpYekZxWnM5QWowdWl2SUhkdTJmSG1lYXo3WkZvZmpWVFZKdGhNdy1HRm45WFAwS1BYNzdYVWx0TW1adDBWRXFlYjhoMEgzR2QzQ3JMY3ZVaUhwNVFiOU94Zi1RbFNHSDAyVlNodlVET1AwWlN2Sk1GaVA1SDBaMURaQ3V5cmZHSmZVdEVza1pIY1NaZWYya2tBdUZN?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "dưỡng tóc"
    ]
   },
   {
@@ -7562,53 +7612,6 @@
    "khoa": [
     "tóc",
     "tẩy tóc"
-   ]
-  },
-  {
-   "d": "2026-11-01",
-   "src": "VTVgo",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Phục hồi nhan sắc cho phụ nữ tuổi 30+: Làm đẹp công nghệ cao: Xóa nếp nhăn - Bay thâm nám - Ngăn rụng tóc",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, rụng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1xTmRTTWJhMFdvZmdlcy1Xcm9DX2tOcXJzdU9CVzA3ZldHMFJ6aGZaajUzbUJTWFEzNnRxTkRWNkg?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "rụng tóc"
-   ]
-  },
-  {
-   "d": "2026-11-01",
-   "src": "Eva.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "3 loại hạt nhỏ bé nhưng là \"trợ thủ” tuyệt vời cho mái tóc",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRk9iT29EeFZrWjhVQUwyTU0tZTNvUDM5XzB2NjI1YXJTUmpPS25ocFBNMlR4X3M4UGZDTUZHdU5vSWtRanYyTUtNTjM3dzVLRjUweFU3eDdRQzhCaG9zRDAydlMtamNqNnpTVmhmRzRVbnMyVTdRc29OS1BSbmRMY0t5OS0yaXpEM2dLOFhWUkRlWUNpRlhVTFpLcGRtZw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-01",
-   "src": "VnExpress · Sức khỏe",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Vì sao tóc bạc sớm?",
-   "s": "Di truyền, căng thẳng, hút thuốc, thiếu chất dinh dưỡng, mắc một số bệnh lý và dùng thuốc có thể khiến tóc bạc sớm ở người trẻ.",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://vnexpress.net/vi-sao-toc-bac-som-5138394.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
    ]
   }
  ]

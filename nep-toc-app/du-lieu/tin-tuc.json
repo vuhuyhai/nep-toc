@@ -1,7 +1,7 @@
 {
- "capNhatLuc": "2026-12-01T15:11:55.443Z",
+ "capNhatLuc": "2026-12-02T21:26:39.357Z",
  "soTin": 480,
- "tinMoiLanNay": 25,
+ "tinMoiLanNay": 16,
  "theoNhom": {
   "nghe": 120,
   "khoahoc": 120,
@@ -66,19 +66,35 @@
  ],
  "tin": [
   {
-   "d": "2026-12-01",
-   "src": "American Salon",
+   "d": "2026-12-02",
+   "src": "Modern Salon",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "vua",
+   "t": "The MODERN Artist Sarah Vondracek: Success Should Be Sustainable",
+   "s": "From her salon suite Beauty Marked in Union, MO, Vondracek deals in beautiful styling, major confidence boosts, and smiles. A MODERN SALON 100 2017 alum, she loves to uplift other beauty professionals through education and practical advice, including advocating for building \"a career that you don't need to recover from.\"",
+   "w": "Tin nghề và vận hành salon. Liên quan tới styling, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.modernsalon.com/articles/the-modern-artist-sarah-vondracek",
+   "khongPT": false,
+   "khoa": [
+    "styling",
+    "salon",
+    "education"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "src": "Cosmetics Business",
    "hang": "Nghề",
    "g": "nghe",
    "imp": "thap",
-   "t": "Mielle Goes Beyond Hair With a Body-Care Line for Melanated Skin",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzIxYXBQTXVXMWJ3QjJUT3VkOVRkSXk4YlVuQ3gxQi0xSDhNb1N0SFFHVjJhX0RtVW40STZxTVkwTE9MWWV4dTJWaVJlRmFVOE41VEJzZTBUUHhKZkw5Z0xaZ2dGNlRfM2lqR0pnSGM2MDAzYVVyQlQzeExGNmc2Q1ZJX3ZTblZkb3JaUU5EMzgtNVp5YUF3?oc=5",
+   "t": "A deep-dive into Sulphate-free Shampoos with Holiferm and Silverson Machines",
+   "s": "Silverson Machines has recently released another collaboration video with Holiferm on their YouTube channel and website. This video, focusing on sulphate-free shampoo formulations and manufacturing, follows two previous videos on skincare emulsions and natural toothpastes",
+   "w": "Tin nghề và vận hành salon. Liên quan tới shampoo. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.cosmeticsbusiness.com/a-deep-dive-into-sulphate-free-shampoos-with",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "salon"
+    "shampoo"
    ]
   },
   {
@@ -109,6 +125,22 @@
    "khongPT": false,
    "khoa": [
     "hair"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "src": "American Salon",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Mielle Goes Beyond Hair With a Body-Care Line for Melanated Skin",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzIxYXBQTXVXMWJ3QjJUT3VkOVRkSXk4YlVuQ3gxQi0xSDhNb1N0SFFHVjJhX0RtVW40STZxTVkwTE9MWWV4dTJWaVJlRmFVOE41VEJzZTBUUHhKZkw5Z0xaZ2dGNlRfM2lqR0pnSGM2MDAzYVVyQlQzeExGNmc2Q1ZJX3ZTblZkb3JaUU5EMzgtNVp5YUF3?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
    ]
   },
   {
@@ -1930,35 +1962,21 @@
    ]
   },
   {
-   "d": "2026-11-12",
-   "src": "Modern Salon",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "vua",
-   "t": "Kao Corporation Appoints Michael Parsons to Lead North American Professional Hair Business",
-   "s": "In this role, Parsons will oversee Sales, Marketing and Education, driving growth across Kao's professional salon, distributor, retail and e-commerce channels while advancing the company's long-term vision for the North American market.",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.modernsalon.com/news/kao-corporation-appoints-michael-parsons-to-lead-north-american-professional-hair-business",
+   "d": "2026-12-01",
+   "src": "Wiley: Journal of the European Academy of Dermatology and Venereology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "cao",
+   "t": "Anifrolumab induces scalp hair regrowth in discoid lupus: Retrospective cohort of 32 patients",
+   "s": "Journal of the European Academy of Dermatology and Venereology, EarlyView.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: cohort. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.70878?af=R",
    "khongPT": false,
    "khoa": [
+    "cohort",
     "hair",
-    "salon",
-    "education"
-   ]
-  },
-  {
-   "d": "2026-11-12",
-   "src": "Salon Today",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "How to Thrive Through the Year-End Rush: Salon Promotions That Pay Off",
-   "s": "The busiest weeks of the year are here, and there’s still time to make sure they drive meaningful revenue for your salon. From gift card promotions and retail ideas to smart follow-up strategies, let’s take a look at how to make every remaining day of the year count and keep clients coming back well into 2027.",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.salontoday.com/articles/how-to-thrive-through-the-year-end-rush-salon-promotions-that-pay-off",
-   "khongPT": false,
-   "khoa": [
-    "salon"
+    "scalp",
+    "hair regrowth"
    ]
   },
   {
@@ -3847,18 +3865,80 @@
    ]
   },
   {
-   "d": "2026-10-27",
-   "src": "Fierce Pharma",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
+   "d": "2026-12-03",
+   "src": "Allure",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
    "imp": "thap",
-   "t": "Sun locks in first DTC spot for alopecia areata med Leqselvi",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkhPVFFoTEJOLUtIV1VYMEVMWjZ1eXV3TnhQeTVhNG50V1ZLUFE1aWNSQm5Qb1BURG83d1N4d1daalg0X3NLeWFmOEFkZGhXSkMySEJFYmRqUjc3NkZSc3VmekZFZkJmUmNETWpvNDB2dS11SWRLdFFkM0lVMTNHWkxqM1cyaUhsMm13SUFQZC0zX3VWVXpV?oc=5",
+   "t": "We Have to End the Myth That Healthy 4C Hair Must Be Shiny",
+   "s": "You can’t tell afro hair is dry just by looking at it.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.allure.com/story/jackie-aina-dry-hair-4c-curl-texture",
    "khongPT": false,
    "khoa": [
-    "alopecia"
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "Short Haircuts for Gray Hair That Look Chic at Any Age",
+   "s": "These cropped cuts make silver strands feel fresh, polished, and modern.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, gray hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/hair/a74579867/best-short-haircuts-for-grey-hair/",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "gray hair"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "Pamela Anderson’s New Airy Bob Is the Simple Way to Add Volume to Fine, Flat Hair",
+   "s": "This bouncy style gives Old Hollywood vibes.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/hair/a74589096/pamela-anderson-airy-bob/",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "src": "Allure",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "When I Lost My Natural Hair, My Identity Was Also at Risk",
+   "s": "My hair was always the strand that connected me to my Blackness. When it fell out after a lung transplant, I felt lost.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.allure.com/story/michaela-angela-davis-natural-hair-loss-personal-essay",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "Kate Middleton’s ‘Soft Cashmere’ Hairstyle Is the Secret to Fuller-Looking Hair: How to Re-Create It",
+   "s": "Long layers and soft highlights offer body and movement without the need for a complete style overhaul.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, hairstyle. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/hair/a74588203/kate-middleton-cashmere-hairstyle/",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "hairstyle"
    ]
   },
   {
@@ -3867,7 +3947,7 @@
    "hang": "Tạp chí",
    "g": "xuhuong",
    "imp": "thap",
-   "t": "We Tested The Shark Jet On 4 Different Hair Types - See Photos",
+   "t": "We Tested The Shark Jet On 5 Different Hair Types - See Photos",
    "s": "The brand says it’s powerful enough to replace your standard blow-dryer, so we put the teeny-tiny hair tool to the test.",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://www.allure.com/story/sharkjet-travel-blow-dryer-review",
@@ -3965,6 +4045,40 @@
    "khongPT": false,
    "khoa": [
     "hair"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "These Cyber Monday Beauty Deals Deserve Your Final Add To Cart",
+   "s": "Black Friday has come and gone, but the biggest shopping weekend of the year isn’t over just yet. Cyber Monday is officially here, bringing with it one last hurrah of seriously good beauty deals. And if you’re experiencing a little add-to-cart fatigue (understandable), we’ve done the heavy lifting for you, sifting through the seemingly endless markdowns to surface only the most need-to-know deals across skincare,…",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, olaplex, hair mask. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/cyber-monday-beauty-deals?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "olaplex",
+    "hair mask"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "cao",
+   "t": "Last Chance! Your Guide To The Best Cyber Monday Deals To Shop ASAP",
+   "s": "Every year, it seems like Black Friday and Cyber Monday sales simply aren’t what they once were. In 2026, that’s not necessarily the case anymore though. Through hours of extensive research, we’ve found the best Cyber Monday deals and can confirm the discounts are discounting! But you still have to shuffle through quite a bit of noise. This is the Super Bowl of online shopping after all, and we’re here to set you…",
+   "w": "Tin xu hướng và thói quen của khách. Có tín hiệu bằng chứng: research. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/best-cyber-monday-deals?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "research",
+    "hair",
+    "olaplex"
    ]
   },
   {
@@ -4080,21 +4194,6 @@
   },
   {
    "d": "2026-11-27",
-   "src": "Allure",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "7 Best Curling Irons for Every Curl Pattern and Hair Length",
-   "s": "Loose waves, tight coils, or everything in between, these wands can handle it all.",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.allure.com/gallery/best-curling-irons-for-every-budget-black-friday",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-27",
    "src": "Elle · Làm đẹp",
    "hang": "Tạp chí",
    "g": "xuhuong",
@@ -4119,6 +4218,38 @@
    "s": "The most flattering styles are less about age and more about shape, movement, and hair health.",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://www.elle.com/beauty/hair/g68810646/how-to-style-hair-for-women-over-50/",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-11-27",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "vua",
+   "t": "80+ Top-Shelf Black Friday Beauty Deals To Shop ASAP",
+   "s": "Black Friday is finally here, and this end-of-year sale-a-bration can feel overwhelming, with add-to-cart burnout and shopping FOMO in full swing. That’s why we’ve swept away the less-than-stellar markdowns and distilled a list of only the most need-to-know deals to make your cyber season shopping seamless and satisfying. Below, we’ve outlined the best deals by category — skincare, makeup, fragrance, hair, and mor…",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, olaplex. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/black-friday-beauty-deals?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "olaplex",
+    "burnout"
+   ]
+  },
+  {
+   "d": "2026-11-27",
+   "src": "Allure",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "7 Best Curling Irons for Every Curl Pattern and Hair Length",
+   "s": "Loose waves, tight coils, or everything in between, these wands can handle it all.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.allure.com/gallery/best-curling-irons-for-every-budget-black-friday",
    "khongPT": false,
    "khoa": [
     "hair"
@@ -4183,6 +4314,25 @@
    "khongPT": false,
    "khoa": [
     "hairstyle"
+   ]
+  },
+  {
+   "d": "2026-11-26",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "vua",
+   "t": "Sephora’s Glamorous Black Friday Deals Have Entered The Chat",
+   "s": "We’ve got four words for you: Sephora. Black. Friday. Sale. While the beauty destination is known for luxury products, there are some truly amazing Black Friday deals to be enjoyed at Sephora now that the biggest shopping day of the year is here. We’re talking sparkling flash deals and half-off discounts on top brands that rarely get marked down. With top-rated customer favorites sure to sell out fast, we’ve done…",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, salon, stylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/sephora-black-friday-deals?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon",
+    "stylist",
+    "customer",
+    "menu"
    ]
   },
   {
@@ -4309,6 +4459,25 @@
    "khoa": [
     "hair",
     "thinning hair"
+   ]
+  },
+  {
+   "d": "2026-11-24",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "vua",
+   "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+   "s": "This holiday season, we’ve found the gifts that feel great to get and even better to give. Shop our collection of editor-approved holiday gift guides here . It's the most wonderful time of the year, and you know what that means: Holiday gift-giving (and unless you've been naughty this year, gift-receiving) aplenty. And if you're a beauty lover, there's probably one thing topping your wish list this year: Beauty-st…",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircare, toner. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "haircare",
+    "toner",
+    "commission",
+    "tiktok",
+    "portfolio"
    ]
   },
   {
@@ -4684,6 +4853,23 @@
   },
   {
    "d": "2026-11-18",
+   "src": "Refinery29 · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "vua",
+   "t": "Luxury Gifts Under $50 That’ll Impress Anyone (Without Breaking The Bank)",
+   "s": "This holiday season, we’ve found the gifts that feel great to get and even better to give. Shop our collection of editor-approved holiday gift guides here . We've already tackled under-$50 beauty gift sets , but now we’re more broadly highlighting under-$50 luxury gifts. Because even if you’re browsing for that hard-to-shop-for friend or well-deserving mother , you can still pamper them while staying within your b…",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.refinery29.com/en-us/best-luxury-gifts-under-50?utm_source=feed&utm_medium=rss",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "commission",
+    "tiktok"
+   ]
+  },
+  {
+   "d": "2026-11-18",
    "src": "IMDb",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4726,25 +4912,6 @@
    "khoa": [
     "hair",
     "hairstylist"
-   ]
-  },
-  {
-   "d": "2026-11-17",
-   "src": "Refinery29 · Làm đẹp",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "vua",
-   "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-   "s": "This holiday season, we’ve found the gifts that feel great to get and even better to give. Shop our collection of editor-approved holiday gift guides here . Fall is almost here, and you know what that means: The holidays are just around the corner. And while it may be early, that hasn’t deterred brands from releasing some of their big-ticket holiday items. Case in point: Beauty-stuffed advent calendars . While the…",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircare, toner. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-   "khongPT": false,
-   "khoa": [
-    "haircare",
-    "toner",
-    "commission",
-    "tiktok",
-    "portfolio"
    ]
   },
   {
@@ -5571,156 +5738,33 @@
    ]
   },
   {
-   "d": "2026-11-10",
-   "src": "Elle · Làm đẹp",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
+   "d": "2026-12-02",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "It Will Become Easier and Easier to Regrow Your Hair",
-   "s": "With new technology, hair loss might be a thing of the past.",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, hair loss. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.elle.com/beauty/hair/a74315681/new-hair-loss-treatments-explained-interview-2026/",
+   "t": "5 kiểu tóc dài giúp gương mặt thanh thoát, trẻ hơn tuổi",
+   "s": "Tóc dài layer, mái bay hay uốn sóng lơi giúp diện mạo mềm mại, trẻ trung, đồng thời tạo hiệu ứng gương mặt thon gọn hơn.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/5-kieu-toc-dai-giup-guong-mat-thanh-thoat-tre-hon-tuoi-5151324.html",
    "khongPT": false,
    "khoa": [
-    "hair",
-    "hair loss"
+    "tóc"
    ]
   },
   {
-   "d": "2026-11-10",
-   "src": "Reddit · r/femalehairadvice",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
+   "d": "2026-12-01",
+   "src": "Kênh 14 · Làm đẹp & Thời trang",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "Should I go ginger?",
-   "s": "Pic 5 is my current hair, it’s been fun but now after years of ”rainbow” colors I’ve been wanting to try something more natural. Not quite ready to go back to my natural hair though (pic 4) 😅 I’m thinking of something like the ginger in pics 1-3. Do you think it would suit me? submitted by /u/Fumitan [link] [comments]",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/femalehairadvice/comments/1xspp2c/should_i_go_ginger/",
+   "t": "Xu hướng tóc uốn 2027: 10 kiểu sóng mềm, tỉa tầng giúp gương mặt thêm thanh thoát",
+   "s": "Muốn đổi kiểu tóc nhưng chưa biết nên uốn thế nào? Xu hướng tóc ngang vai và tóc dài vừa năm 2027 thiên về những đường cong mềm mại, độ phồng tự nhiên và cách tỉa tầng tạo độ bay.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://kenh14.vn/xu-huong-toc-uon-2027-10-kieu-song-mem-tia-tang-giup-guong-mat-them-thanh-thoat-215261130163312777.chn",
    "khongPT": false,
    "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "Allure",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Does Nizoral Actually Help With Hair Loss?",
-   "s": "Turns out, there’s some truth to all the social chatter.",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, hair loss. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.allure.com/story/ketoconazole-for-hair-loss",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "hair loss"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "Reddit · r/Hair",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "The V cut is one of the best hair decisions I've made",
-   "s": "submitted by /u/Faye1991 [link] [comments]",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/Hair/comments/1xrxraq/the_v_cut_is_one_of_the_best_hair_decisions_ive/",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "Reddit · r/femalehairadvice",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
-   "imp": "vua",
-   "t": "Do I look better with straight or curly hair?",
-   "s": "submitted by /u/InstructionJolly1304 [link] [comments]",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, curly hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/femalehairadvice/comments/1xs96gc/do_i_look_better_with_straight_or_curly_hair/",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "curly hair"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "Reddit · r/femalehairadvice",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Hey, how do I make C curls",
-   "s": "So I know it might be a little weird that a guy is posting on a girl's sub reddit but I can't really ask in the male sub reddit as a few of my friends joked about me being a femboy and I didn't find it funny. So I ADORE curls that end curved in, like for example hair that goes straight and then at the ends it curls a little, always adored it, I especially love face framing curls, bit I have no clue how to do it, I…",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/femalehairadvice/comments/1xs391v/hey_how_do_i_make_c_curls/",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "HELLO!",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Charlize Theron makes a case for the ‘winge’ – the low-commitment hair trend to try this party season",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVhid2RwaXF2MzZKT2JwMnY2RV9mQ1ZfekRZVGhzMVBEck5YZ1Y4clc4ZFJXWnFXLXcxX0N6ZTJMaDJiWEVyX25OWUhKbzUzc3YzNjRwTHo2d3haeVZvX1hUYUg1b1VwMEZwdE9SZ3M4eFZrNnU1MHBIb3hIZHpZVHJTREpJbVVuSFNEWTRaOXJLZkQ4VXA0ekJORlVBZExlSUYxYlg5NDU3dw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-10",
-   "src": "Byrdie",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Jennifer Aniston’s “Less Is More” Hair Routine Now Includes This Hairspray",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fakNaQnE1bzlUdlI0aDNqQXlxOTQtRTRPblRNVV95OW40QU9BUmkyMjM0czFEamZob2JoVEJKTEtCUnlQU0JnRjNZZ3dCS2pZTXFOR21NMVJMbTkxZkFVRU9tUXByNUxDbTVXSFJXOUJ6Q2tKbU5F?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-09",
-   "src": "ELLE",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "The Waterfall Bob Is the Polished Fall Haircut That Still Looks Effortless",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xaEJpU3NIRlVrekJ5M0Etd3Q5NU9scVVnVFMxOHh5TmRDUUkyS3Y4YmNfWU5pT2lWYTdrM0l6bFhvUzFsTzZNcU1WbXBLeFExN0x3X1R1WlBXQ25udEFqVWNfQkgyaGZuN3JBM1hUQzE?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "haircut"
-   ]
-  },
-  {
-   "d": "2026-11-09",
-   "src": "Vogue",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Lily James Backs Winter’s Most Luxurious-Looking Hair Trend",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CcVN0UENwbHFnUnBaLS1kNk82eWVKZ0lzSDExWGxFRmhsbGNMU2RzNXRnNkUtQ3NRN2NDaTFHdjhGdURQbU9Na2NVSGZYYWRKM1RTdmlGUXFrWjNpVkYzMnljWQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
+    "tóc"
    ]
   },
   {
@@ -5733,21 +5777,6 @@
    "s": "",
    "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVQ1U2RDbHZId3pYTVRkenB6VTdubzBYUGpLX0lRWHItOWtnLWNxVGtOLUpFZUI3UXdtcHBnenRyeEVqeWMxSTVacnd2aExFeGpwbHhLOXdyX01fb2x1di1uRlBpZV9xTDBpZ1kxaWx6N1ZZUU5WWGpLQTVNVjJmVnZEZk9XWFV1Sl9WamZqMDhSLWdrbUVmUmxlSWxjLUw4cjFfaU90b0lib3hxSlE3OFAxN3h6LTJNRHExS0hB?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "src": "Kenh14.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Xu hướng tóc uốn 2027: 10 kiểu sóng mềm, tỉa tầng giúp gương mặt thêm thanh thoát",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRFM3U2duSFVyeEhxUXgtSDY5NTlLZm1Ob1JhZFp0SC15bE8tbkpBVmo2N0JmX0Q0MVVQekZ6cTZmclJ6SWxXODNNcUoxZFUzQWxnMmRYVHdUSnUwUjZLQlJ3UmhaNkJzR2o3blhNcVVveGMwVGpPZmYtNDU5S2NpVk1La3JFeHdvTHpadXVwLWZaQVNYMlh0TDZuZ2w0Z3JnckF3V09ZN3U3elk5TFpiWVFFbENOV0pVb0RCLQ?oc=5",
    "khongPT": false,
    "khoa": [
     "tóc"
@@ -5822,21 +5851,6 @@
    "src": "Eva.vn",
    "hang": "Việt Nam",
    "g": "vn",
-   "imp": "thap",
-   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlhPYzBRWXNHSHU0SWduVU5MVmlzd3VISThKcUkydzFjZVZiWFBwblVER3paLWRGRThiMlJJWldpM01LNnM4QUFyR01IS3VyRENsUFZoR0JDZ2xLRldJbjNkUk5BQ0YwUm5ZRnIxT2FEZTNhcldUaU1YLWJzclZScC1rekZDNFdYa0gyY0pSWlJmSXlsbHRLNVpB?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-29",
-   "src": "Eva.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
    "imp": "cao",
    "t": "Phát hiện 7 xoáy tóc kỳ quặc trên đầu con trai, người mẹ vội đưa đi khám, bác sĩ kinh ngạc kết luận",
    "s": "",
@@ -5896,6 +5910,21 @@
   },
   {
    "d": "2026-11-28",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
+   "s": "Song Hye Kyo thường chọn những kiểu tóc gọn gàng, mềm mại như bob ôm mặt, uốn cụp giúp diện mạo trẻ trung mà vẫn thanh lịch.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/4-kieu-toc-giup-song-hye-kyo-tre-trung-thanh-lich-o-tuoi-45-5149885.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-28",
    "src": "Tuổi Trẻ Cười",
    "hang": "Việt Nam",
    "g": "vn",
@@ -5945,6 +5974,21 @@
   },
   {
    "d": "2026-11-27",
+   "src": "Kênh 14 · Làm đẹp & Thời trang",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "\"Ổ bánh mì\" độc lạ của Tóc Tiên: Nhìn thấy hoảng nhưng bên trong toàn thứ tốt cho da",
+   "s": "Tóc Tiên từng có một phiên bản bánh mì khá đặc biệt: Không dùng bánh mì truyền thống mà lấy ớt chuông vàng làm phần vỏ, bên trong kết hợp cá hồi, cà chua bi và rau rocket.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://kenh14.vn/o-banh-mi-doc-la-cua-toc-tien-nhin-thay-hoang-nhung-ben-trong-toan-thu-tot-cho-da-215261127220436605.chn",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-27",
    "src": "스타뉴스",
    "hang": "Việt Nam",
    "g": "vn",
@@ -5962,21 +6006,6 @@
   },
   {
    "d": "2026-11-27",
-   "src": "Kênh 14 · Làm đẹp & Thời trang",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "\"Ổ bánh mì\" độc lạ của Tóc Tiên: Nhìn thấy hoảng nhưng bên trong toàn thứ tốt cho da",
-   "s": "Tóc Tiên từng có một phiên bản bánh mì khá đặc biệt: Không dùng bánh mì truyền thống mà lấy ớt chuông vàng làm phần vỏ, bên trong kết hợp cá hồi, cà chua bi và rau rocket.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://kenh14.vn/o-banh-mi-doc-la-cua-toc-tien-nhin-thay-hoang-nhung-ben-trong-toan-thu-tot-cho-da-215261127220436605.chn",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-27",
    "src": "VnExpress · Sức khỏe",
    "hang": "Việt Nam",
    "g": "vn",
@@ -5988,21 +6017,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-26",
-   "src": "VTVgo",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Thần tượng đối thần tượng - THE HEROES | Tập 3 | Khắc Hưng \"hói đầu\" khi phân chia 300 triệu cho Erik, JSol, Ali Hoàng Dương,Mỹ Anh",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fLVRrWDhTamVQdnJUMjctTDEzUEJEZEhTT0VaRkc1eGoyQUxqUjVRRHpkM0VJdFFMdTF5RGpWdk4?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hói"
    ]
   },
   {
@@ -6036,6 +6050,21 @@
    "khoa": [
     "thử nghiệm",
     "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-26",
+   "src": "VTVgo",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Thần tượng đối thần tượng - THE HEROES | Tập 3 | Khắc Hưng \"hói đầu\" khi phân chia 300 triệu cho Erik, JSol, Ali Hoàng Dương,Mỹ Anh",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fLVRrWDhTamVQdnJUMjctTDEzUEJEZEhTT0VaRkc1eGoyQUxqUjVRRHpkM0VJdFFMdTF5RGpWdk4?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hói"
    ]
   },
   {
@@ -6543,6 +6572,21 @@
   },
   {
    "d": "2026-11-18",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Châu Huệ Mẫn gần 40 năm gắn bó với mái tóc đen dài",
+   "s": "Mái tóc đen dài, buông mềm cùng phần mái ngang là hình ảnh quen thuộc của Châu Huệ Mẫn từ những năm đầu sự nghiệp.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/chau-hue-man-gan-40-nam-gan-bo-voi-mai-toc-den-dai-5146055.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-18",
    "src": "aFamily",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6555,21 +6599,6 @@
    "khoa": [
     "tóc",
     "rụng tóc"
-   ]
-  },
-  {
-   "d": "2026-11-18",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Châu Huệ Mẫn gần 40 năm gắn bó với mái tóc đen dài",
-   "s": "Mái tóc đen dài, buông mềm cùng phần mái ngang là hình ảnh quen thuộc của Châu Huệ Mẫn từ những năm đầu sự nghiệp.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/chau-hue-man-gan-40-nam-gan-bo-voi-mai-toc-den-dai-5146055.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
    ]
   },
   {
@@ -6777,6 +6806,22 @@
   },
   {
    "d": "2026-11-13",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Ba màu nhuộm hợp mùa lạnh, giúp giấu nhẹm tóc bạc",
+   "s": "Tóc nhuộm highlight hay các gam màu nâu đều phù hợp nhuộm khi thời tiết chuyển lạnh vừa giúp diện mạo thêm mới mẻ vừa hạn chế tóc bạc lộ rõ.",
+   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/ba-mau-nhuom-hop-mua-lanh-giup-giau-nhem-toc-bac-5144191.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tóc bạc"
+   ]
+  },
+  {
+   "d": "2026-11-13",
    "src": "Bệnh viện Đa khoa Tâm Anh",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6803,22 +6848,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Ba màu nhuộm hợp mùa lạnh, giúp giấu nhẹm tóc bạc",
-   "s": "Tóc nhuộm highlight hay các gam màu nâu đều phù hợp nhuộm khi thời tiết chuyển lạnh vừa giúp diện mạo thêm mới mẻ vừa hạn chế tóc bạc lộ rõ.",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/ba-mau-nhuom-hop-mua-lanh-giup-giau-nhem-toc-bac-5144191.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
    ]
   },
   {
@@ -6851,6 +6880,21 @@
    "khoa": [
     "tóc",
     "rụng tóc"
+   ]
+  },
+  {
+   "d": "2026-11-12",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Kiểu tóc ‘quốc dân’ đi đâu cũng hợp của Tăng Thanh Hà",
+   "s": "Tăng Thanh Hà ưu ái kiểu tóc buộc đuôi ngựa đơn giản, gọn gàng nhưng không kém phần thanh lịch, phù hợp từ dạo phố đến những sự kiện trang trọng.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/kieu-toc-quoc-dan-di-dau-cung-hop-cua-tang-thanh-ha-5143370.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -6900,21 +6944,6 @@
    "khoa": [
     "tóc",
     "dầu gội"
-   ]
-  },
-  {
-   "d": "2026-11-12",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Kiểu tóc ‘quốc dân’ đi đâu cũng hợp của Tăng Thanh Hà",
-   "s": "Tăng Thanh Hà ưu ái kiểu tóc buộc đuôi ngựa đơn giản, gọn gàng nhưng không kém phần thanh lịch, phù hợp từ dạo phố đến những sự kiện trang trọng.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/kieu-toc-quoc-dan-di-dau-cung-hop-cua-tang-thanh-ha-5143370.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
    ]
   },
   {
@@ -7237,6 +7266,22 @@
   },
   {
    "d": "2026-11-07",
+   "src": "VietnamNet · Sức khỏe",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Vì sao tóc bạc sớm, có phải do máu xấu?",
+   "s": "Độ tuổi xuất hiện tóc bạc tự nhiên trung bình ở người da vàng là 40 tuổi tuy nhiên nhiều người bạc tóc từ khi mới ngoài 20. Nhiều người băn khoăn liệu có phải tóc bạc sớm do máu xấu?",
+   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://vietnamnet.vn/vi-sao-toc-bac-som-co-phai-do-mau-xau-hay-di-truyen-2571676.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tóc bạc"
+   ]
+  },
+  {
+   "d": "2026-11-07",
    "src": "Báo Phú Thọ",
    "hang": "Việt Nam",
    "g": "vn",
@@ -7264,22 +7309,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-07",
-   "src": "VietnamNet · Sức khỏe",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Vì sao tóc bạc sớm, có phải do máu xấu?",
-   "s": "Độ tuổi xuất hiện tóc bạc tự nhiên trung bình ở người da vàng là 40 tuổi tuy nhiên nhiều người bạc tóc từ khi mới ngoài 20. Nhiều người băn khoăn liệu có phải tóc bạc sớm do máu xấu?",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://vietnamnet.vn/vi-sao-toc-bac-som-co-phai-do-mau-xau-hay-di-truyen-2571676.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
    ]
   },
   {
@@ -7593,22 +7622,6 @@
     "tóc",
     "làm tóc",
     "thợ làm tóc"
-   ]
-  },
-  {
-   "d": "2026-11-03",
-   "src": "Sức khỏe & Đời sống",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "4 thảo mộc lành tính và dinh dưỡng đúng cách phục hồi tóc khô xơ",
-   "s": "SKĐS - Để phục hồi tóc khô xơ hiệu quả, cần kết hợp chế độ dinh dưỡng cùng một số nguyên liệu thảo mộc lành tính.",
-   "w": "Tin trong nước. Liên quan tới tóc, phục hồi tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://suckhoedoisong.vn/4-thao-moc-lanh-tinh-va-dinh-duong-dung-cach-phuc-hoi-toc-kho-xo-169261030105104446.htm",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "phục hồi tóc"
    ]
   }
  ]

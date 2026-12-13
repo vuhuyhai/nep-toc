@@ -1,7 +1,7 @@
 {
- "capNhatLuc": "2026-12-12T14:16:56.556Z",
+ "capNhatLuc": "2026-12-13T12:36:24.489Z",
  "soTin": 480,
- "tinMoiLanNay": 15,
+ "tinMoiLanNay": 10,
  "theoNhom": {
   "nghe": 120,
   "khoahoc": 120,
@@ -65,6 +65,38 @@
   "VietnamNet · Sức khỏe"
  ],
  "tin": [
+  {
+   "d": "2026-12-13",
+   "src": "WBOC TV",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Local hair salon burns down from fire near Harrington",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmlmSlRoOGlOaFh3c0FKa3BMZlVSTl9maVF5WHZBTllfZXlWbExteXg4ODhCUFE2Tk5GU0pXbEtHekdYR1ZTcUlNc0I1aV8tc0JaaFphb044Y25MSXM2QmxSRTJacW5QamZmQmYzbHdLd1hsWGMwcVo3MGY5Z19JMGxUMllEeVI1dWpBU0VfWVZKUmVHZmRFNjA4OEstTG9LT3Yxd3RGN0s1M1VNcXNtclFwcjBnUF9hQTlaeVQyTS1pZm1hWTlFYw?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "src": "WMDT",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Small hair salon in Harrington ravaged by fire; marshals investigate",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVEpvYTV6MWRWUHZ4STZSWE1hT2I3ZkU2cmtiS0ZiTlFzSGhFb1d6R3lDN2prWm1MeWZWSmdpZTBJTnAycl90MVFpZm44b3VlS0h6QllzdF9oV2hMUWpjY0FFd2FNVHhQUnl4RmduekdGdXpldkVaY2Z4bERfTk01UW8xdVY1U1VMQkNrZDF4NXI1Q0xpVEpTUHBKZjB3THJYdzZSQnJNMWZ2RTFhaFE4ekN4aGZpU0M3VzU5Z3ZJem5id3otZzl6X0JtTUV6LWZaM3R6WUxWV2dtU3M?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "salon"
+   ]
+  },
   {
    "d": "2026-12-12",
    "src": "Monmouthshire Beacon",
@@ -208,14 +240,14 @@
   },
   {
    "d": "2026-12-10",
-   "src": "Yahoo",
+   "src": "FOX 11 Los Angeles",
    "hang": "Tổng hợp",
    "g": "nghe",
    "imp": "thap",
    "t": "Famous hairstylist reflects on his 40 year career and unique looks",
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới hairstylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTJ0cl9wQzNZQWxRdV9uazVER1ZPd2lFUVZqcFNIQ2hHOEhNblE3dVc0SUthS2V4UmphNTZieUh2MjFQbDVRcVJRams5U04yWEJKNDJ2YzZHdHo4dHVudkJKVXM4d01UR2VGY3FlOTJ0VFJyQk5Wcjc5MFM5dXcwWkQ3QXVnZXczaUotNnNYRQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbXNYUTZpSTB4NTJSRGhFdVVZcG16UlB5ZGNRSThPQUxPNXhiYlUyWVZlbHhuc1A1S2wwTl9IQTQtamNRUE5LUktYVHRGTkliVUVfamRDZ3c3UXA00gFiQVVfeXFMTnVBX1dqTEllS3FUZVlyekhVci00WVhqVHc2ZnRCLXYzb09HdVZDSF9WWENvSTRWTEhyV1Z2N0xCRkZjVmdCZEpEZnU0enVnWTd6QXR5N094TldqVlJWbGRMN0E?oc=5",
    "khongPT": false,
    "khoa": [
     "hairstylist"
@@ -1408,22 +1440,6 @@
   },
   {
    "d": "2026-11-26",
-   "src": "Behindthechair.com",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Haircut Not Falling Right? Check Hair Condition First",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair, haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3I1Yi1ZNUNYMnRkVTJ2YUlUb29Rd19pc3AzY0ZESnRwc2h5Z3dWSG1rUW1CdDJQaGIzdGpzYnYwQmJmbUkzdkYtcUU4dl93dTJZS3JjamozelQzd3FqUEluMHloSnVUSTJQclNBakNMQ2xzSXY5WDJCcDhWQjhWcFczQmN0b3J1Sko2VDY3NA?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "haircut"
-   ]
-  },
-  {
-   "d": "2026-11-26",
    "src": "Beach Metro Community News",
    "hang": "Tổng hợp",
    "g": "nghe",
@@ -1547,6 +1563,22 @@
    "khoa": [
     "hair",
     "salon"
+   ]
+  },
+  {
+   "d": "2026-11-25",
+   "src": "Behindthechair.com",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Haircut Not Falling Right? Check Hair Condition First",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair, haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3I1Yi1ZNUNYMnRkVTJ2YUlUb29Rd19pc3AzY0ZESnRwc2h5Z3dWSG1rUW1CdDJQaGIzdGpzYnYwQmJmbUkzdkYtcUU4dl93dTJZS3JjamozelQzd3FqUEluMHloSnVUSTJQclNBakNMQ2xzSXY5WDJCcDhWQjhWcFczQmN0b3J1Sko2VDY3NA?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "haircut"
    ]
   },
   {
@@ -1926,36 +1958,6 @@
    ]
   },
   {
-   "d": "2026-11-21",
-   "src": "Behindthechair.com",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "7 New Hair Launches Stylists Need To Know This November",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTmJISk9rWFFVUFpzS1RDRXhENHBIZURwVzd5bkg4LTRVQzRiWjZVWHpaVDRuZ1d5eHhBVUZMQi1HQnQzNTZuRV9COE56LU1yWnFIaWdfX2hSNjhtajJULWNxN1UyNk5DNTA3UG9fRDlLWnh2ZlU0SkZLdnFCZmx2R3Q3YzJLQzlsQjhQQ3VEdGZkOUY1dU1v?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-21",
-   "src": "American Salon",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "As Women's Sports Boom, e.l.f. Beauty Goes All In",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZEI2VURJanFORnBBbTduUmhJQzBiSUNfemZXNWVUOXVNbzh6TGYtZEQ5OGNtenhmcW5UTURPcVB2LTFtLWktQmJTVUVqNUM2MGJtOFY3MXFpcDF4WUJ2TDRQQ3J6eVNJM05iZmFBdHBaOXp4YVk4eWRsVHYyem5pdkRVMkZXZDQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "salon"
-   ]
-  },
-  {
    "d": "2026-12-12",
    "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
    "hang": "Học thuật",
@@ -2020,6 +2022,23 @@
    "khongPT": false,
    "khoa": [
     "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "src": "Yahoo Lifestyle Canada",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "cao",
+   "t": "My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: dermatologist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "dermatologist",
+    "hair",
+    "hair loss"
    ]
   },
   {
@@ -2155,10 +2174,10 @@
    "hang": "Tổng hợp",
    "g": "khoahoc",
    "imp": "thap",
-   "t": "New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds",
+   "t": "Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making",
    "s": "",
    "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5",
    "khongPT": false,
    "khoa": [
     "alopecia"
@@ -2170,10 +2189,10 @@
    "hang": "Tổng hợp",
    "g": "khoahoc",
    "imp": "thap",
-   "t": "Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making",
+   "t": "New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds",
    "s": "",
    "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5",
    "khongPT": false,
    "khoa": [
     "alopecia"
@@ -3337,21 +3356,6 @@
   },
   {
    "d": "2026-11-16",
-   "src": "AJMC",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Alopecia Areata Might Be Tied to Higher Long-Term Glaucoma Risk",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzBVbnNsc01XX0RZMFlMRW9SYmdkRHFwYTVYWkZTMDNFVWVPVUgxQ2JPMGhIU3V4VHIxQW9rWW14aVRfSGdCN0R4QmJZc2FSbmQ0OV95OXZ1VFRtdU9adGFpTUFkc2k2bF9NbVVzaTM4WElkcFNSdnpxN01BNllsRkVsS19uNVpNUWVkRElid0Q3am8?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-11-16",
    "src": "EMJ",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -3364,6 +3368,21 @@
    "khoa": [
     "hair",
     "hair growth",
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-16",
+   "src": "AJMC",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Alopecia Areata Might Be Tied to Higher Long-Term Glaucoma Risk",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzBVbnNsc01XX0RZMFlMRW9SYmdkRHFwYTVYWkZTMDNFVWVPVUgxQ2JPMGhIU3V4VHIxQW9rWW14aVRfSGdCN0R4QmJZc2FSbmQ0OV95OXZ1VFRtdU9adGFpTUFkc2k2bF9NbVVzaTM4WElkcFNSdnpxN01BNllsRkVsS19uNVpNUWVkRElid0Q3am8?oc=5",
+   "khongPT": false,
+   "khoa": [
     "alopecia"
    ]
   },
@@ -3861,18 +3880,18 @@
    ]
   },
   {
-   "d": "2026-11-06",
-   "src": "EBONY Magazine",
+   "d": "2026-12-13",
+   "src": "Glam",
    "hang": "Tổng hợp",
-   "g": "khoahoc",
+   "g": "xuhuong",
    "imp": "thap",
-   "t": "Dr. Kari Williams Is Bringing Science, Culture and a New Standard of Care to Black Hair",
+   "t": "Keira Knightley & 5 Other Celebs Embracing The Flippy Bob Haircut Trend",
    "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEF2cEU3d2t4TXNObzBOVEZ0WWtyR1U3b0dmUU1EeG9uSlJTZGk2YmdaLUpqVDRmTWI1R3U5RUVudlplWWU0MHZNMDdSRUtnX0pBSjdhU2RjdENOMEZGYjJpT2tBSHBUcGt1c1JFOGlBeWlMTmk4OVRLNmo0LWU4NktWc0xydE8xWURGMVRfNmt1ajlJNXRHUWN5TUw1RHhnZWxuLWZXdkFDRGJO?oc=5",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3ZtX2YzVUlhNzRmTTVaajVqMFdoVkNJOUhPOUQxc09Bbkw1LXVJRmpyNmNSWFVUTEdUb3IxMFJkUEo0MTl5elo1ZzVQYmlKVks2WmtmbFhwVlNOVG1GNldSeXN6OUdFeEQ0dTA5ZDIzT0R4SzZ4STNZb0VFY0VTMVA3cldGNzZRQlRXeWVINnE3VThwdjBnZy1LYWV1NC1lTUNMM05meWdJUUxPclU2R05xLU1NNEo4NkE?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair"
+    "haircut"
    ]
   },
   {
@@ -4813,14 +4832,14 @@
   },
   {
    "d": "2026-11-27",
-   "src": "Detroit Free Press",
+   "src": "Wisconsin Farmer",
    "hang": "Tổng hợp",
    "g": "xuhuong",
    "imp": "thap",
    "t": "MODAMODA Highlights Scalp Care as Part of K-Beauty’s Glass Hair Trend",
    "s": "",
    "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzlXM09OTDZ1NnlldGZtdWhlcUVrR1IwUmtnbEN3RHJiRURoX2lUVE9wY1hGcS0tTlhlWFlXRExxTUZWWkpfeXNxdU1Hak03dnVrQktwZTVURWE3RkJ3MjZlY1NFMDFWbVJhdWNmc0J5THZ6WTRTQ2FvSURUUjd5S24xSTEtb2pyVXVjSUl4M2taRWU1RWZDcHFlVkd6ZHpsT3hXTFgwSVh3cXIwSHBQZzVJZUNUdFZsYWc?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcExRQUVROFk0VTdocDItSFJFTkRxQ2dfUnpPYjVOLU1BSUdvdGZhLVdkLWVZcHNUWTlfbnV0SVdKME9sZVJNTU9TSm53VkxZRmxkV0l4andpc2dFVWRPaDFPTlRoYXQyekN3SEtFRzFYeVJOaWY3S2pPcDlmRWhMUDNpZ0hOQWt6X0ZfN05qbjJCQ05vUUs5ajNSREVwQXpOVndicnh0SFY2TmpsZTFURk9lUnIzZFo2Yzl4YXRwbw?oc=5",
    "khongPT": false,
    "khoa": [
     "hair",
@@ -5032,22 +5051,6 @@
    ]
   },
   {
-   "d": "2026-11-25",
-   "src": "Glam",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "She Revives Her Thinning Hair With One Simple Color Shift: Smoky Charcoal Gray",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZHdMSGZuQUNPblpUN1FSVzctYUlDYjVIMWxlbXBuT1M3WHZLVE9zQkpOX2kwNnhtNVVOdEhMVXVrMmpBSFNqTTV0U0lzSlpmNXlhWE5hNEpKNC0tVVZ1VkR0enNHamQ0NTVybF9neVppTE5WX0hRVzZ2XzRqa3FUUXByZUZwdEktdzFkaWJLd2haZE0?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "thinning hair"
-   ]
-  },
-  {
    "d": "2026-11-24",
    "src": "Yahoo",
    "hang": "Tổng hợp",
@@ -5061,6 +5064,22 @@
    "khoa": [
     "hair",
     "gray hair"
+   ]
+  },
+  {
+   "d": "2026-11-24",
+   "src": "Glam",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "She Revives Her Thinning Hair With One Simple Color Shift: Smoky Charcoal Gray",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZHdMSGZuQUNPblpUN1FSVzctYUlDYjVIMWxlbXBuT1M3WHZLVE9zQkpOX2kwNnhtNVVOdEhMVXVrMmpBSFNqTTV0U0lzSlpmNXlhWE5hNEpKNC0tVVZ1VkR0enNHamQ0NTVybF9neVppTE5WX0hRVzZ2XzRqa3FUUXByZUZwdEktdzFkaWJLd2haZE0?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "thinning hair"
    ]
   },
   {
@@ -5731,18 +5750,49 @@
    ]
   },
   {
-   "d": "2026-11-16",
-   "src": "Reddit · r/femalehairadvice",
-   "hang": "Cộng đồng",
-   "g": "xuhuong",
+   "d": "2026-12-13",
+   "src": "CafeF",
+   "hang": "Việt Nam",
+   "g": "vn",
    "imp": "thap",
-   "t": "Keep the bangs or grow back out?",
-   "s": "First time getting bangs. Boyfriend doesnt like them and Im realizing now they might not look good on me lol. I need honest opinions on how they look on me and if I should grow them out or if I need to style my hair/the bangs differently. 🥶🥶🥶 (last pic is pre bangs) submitted by /u/iceworm2 [link] [comments]",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.reddit.com/r/femalehairadvice/comments/1xxjeh8/keep_the_bangs_or_grow_back_out/",
+   "t": "Thức khuya chạy deadline, nam nhân viên IT 25 tuổi hói đầu như bố ngoài 50",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkNqU2Z2cHdBMXh1Vk4xaFJRZHJWbkFYT1UyOXctdktXaU4wU1NqOVN4SEJGbnVlUk1tME1Wa1pYRFhMNVZ0MEhlSEtlWVR3OFBqbXgtaG50NjFBd0M0T2tiTWg0RFRmamVIR2N0VU1iNnJjdE4xbTFCR1ZVZFJPTHFtc0RrWTNPS2JTQWZIWEM1TXk2SURxQUdwcUdzcHhKd21WWnFNT1FramZKa0lpRkNGdw?oc=5",
    "khongPT": false,
    "khoa": [
-    "hair"
+    "hói"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "src": "Gia đình & Xã hội",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "cao",
+   "t": "Nam nhân viên IT 25 tuổi hói đầu như người ngoài 50, bác sĩ chỉ rõ sai lầm nhiều bạn trẻ Việt mắc phải",
+   "s": "",
+   "w": "Tin trong nước. Có tín hiệu bằng chứng: bác sĩ. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcV9kX0dQOTJEdUpCSk5Obm5JWGl0MThxTks3VTVJeE45ZVNSRkU1UW1iM3A5cjVyQ3JUUTZ0SFRCUUMtRmhsdTdWcDJRVE5sXzFIdW9UWWRfNHdwRVpHOU16QWJHTXBlOElueERuLWQyMXlzaVF6VlRuZm4zR2ljb0J6Z2Q4Z3BmVW1qU09uS19CWXVzRVgtWnQ3QXRUMy1JcHZJRW9pcndHWnlJMUFIdkMzTlFoZUl4NlVvMXB1V0pIc3pCWmRrYVVfMjg3TllUUHhfYS1SVzhqdm52M21wX0J6Y1BSN01raFI3X3Jjcw?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "bác sĩ",
+    "hói"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "src": "Eva.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Á hậu không răng, không tóc gây tranh cãi",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeUEwZE9kc3NmSGRDTEliNVNaa3RCZC1tRXFWRkRGTm5CdF8tVXJWMHlEM0wtYWtZX0RtTGdmUWN6bDlWTEtlVC15WnNrd2w2MDExVnd3Y0Y4WHVSSXdYSThlMnVYNkVxMUVjODRpMkFNXzRaNGg1bHM5bDNMdExfWQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -5786,6 +5836,21 @@
    "s": "",
    "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORnF3dnZNbFU2d1RiUlNOdDk0TjdKSXR1LU02cU41X0dqdEN6NUJ1NmdwbjV2Vm9qMGd0c3lJUmRKU05Zek9nQWFsSGpPQWliTFNackpHMTU1RkZMejQ2TnExaU1SV0lsNjZzSmNsV0xhT3I0SEFRTDNfQ2FVbDg3bTg5SURESDcwYlNBX1VjQmdnODNnd1pHN3Q1UWY5UFh6S29jdzR5Umk5R3BuTTJUQzJlS2FZNXNMaXlKSg?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "src": "Kênh 14 · Làm đẹp & Thời trang",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Đổi tóc đón năm mới: 10 sắc nâu nhẹ nhàng, dễ kết hợp từ tóc bob đến tóc dài",
+   "s": "Từ nâu trà đen đến nâu mocha, bảng màu tóc nâu mang đến nhiều lựa chọn làm mới diện mạo mà vẫn giữ vẻ tự nhiên, nhẹ nhàng.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://kenh14.vn/doi-toc-don-nam-moi-10-sac-nau-nhe-nhang-de-ket-hop-tu-toc-bob-den-toc-dai-215261210101929751.chn",
    "khongPT": false,
    "khoa": [
     "tóc"
@@ -6288,22 +6353,6 @@
   },
   {
    "d": "2026-12-05",
-   "src": "Tuổi Trẻ Cười",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Mẹ 3 con Nhã Phương nhuộm tóc cam, lên đồ cá tính tuổi 36",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, nhuộm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmswS0R1RHM1QlF4YWU0U0hLa0psZEdiVmd6NVd4VmxrQ0RwUWhybWRoRmJBa2VwSU9SQTFmYkxydGRYbnVMMkFTMHZYZFNHcUJOajQzcTZNY1lSVFlxc1dBZGZDMl9vZWtWUkRHWTNVNWc0UWEyR3dLejhYTldPU3VVTWdzRG0tUDdVSGdaRmk2QWU1MFVFTklGSzFKVjRfdGVFT2xn?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "nhuộm tóc"
-   ]
-  },
-  {
-   "d": "2026-12-05",
    "src": "SOHA",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6332,6 +6381,22 @@
    "khongPT": false,
    "khoa": [
     "bác sĩ",
+    "tóc",
+    "nhuộm tóc"
+   ]
+  },
+  {
+   "d": "2026-12-05",
+   "src": "Tuổi Trẻ Cười",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Mẹ 3 con Nhã Phương nhuộm tóc cam, lên đồ cá tính tuổi 36",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, nhuộm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmswS0R1RHM1QlF4YWU0U0hLa0psZEdiVmd6NVd4VmxrQ0RwUWhybWRoRmJBa2VwSU9SQTFmYkxydGRYbnVMMkFTMHZYZFNHcUJOajQzcTZNY1lSVFlxc1dBZGZDMl9vZWtWUkRHWTNVNWc0UWEyR3dLejhYTldPU3VVTWdzRG0tUDdVSGdaRmk2QWU1MFVFTklGSzFKVjRfdGVFT2xn?oc=5",
+   "khongPT": false,
+   "khoa": [
     "tóc",
     "nhuộm tóc"
    ]
@@ -6619,6 +6684,21 @@
   },
   {
    "d": "2026-11-29",
+   "src": "ELLE",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Đi tìm cảm hứng làm đẹp cho mùa lễ hội với 6 kiểu tóc mái đang “lên ngôi”",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95SXhJSnIwMVp2bVFJWjl6Umd3ZWhXQXFEV1RqeE5BZW9QMERKaHpqWUs3SW5LeERuOFRGNGx3Yjl5a1dLQzk4aDl1Q1ZtS05Pd0o5ZVJaRWpwMGlPSGZDZW5kVUg3Y0xGQndnUV9OTQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-11-29",
    "src": "Eva.vn",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6648,21 +6728,6 @@
     "salon",
     "tóc",
     "salon tóc"
-   ]
-  },
-  {
-   "d": "2026-11-29",
-   "src": "ELLE",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Đi tìm cảm hứng làm đẹp cho mùa lễ hội với 6 kiểu tóc mái đang “lên ngôi”",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95SXhJSnIwMVp2bVFJWjl6Umd3ZWhXQXFEV1RqeE5BZW9QMERKaHpqWUs3SW5LeERuOFRGNGx3Yjl5a1dLQzk4aDl1Q1ZtS05Pd0o5ZVJaRWpwMGlPSGZDZW5kVUg3Y0xGQndnUV9OTQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
    ]
   },
   {
@@ -7558,69 +7623,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "Bệnh viện Đa khoa Tâm Anh",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Rụng 100 – 200 sợi tóc mỗi ngày do căng thẳng",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWklwOXk5bHJjSnhwUVpUdFBFbnNYSXZIQWVRMWwyVUV1cUt5MUw3SmlfT3B1Y1BQUlYtdkJSb21DeGlvVGpsdEJnaWFZS29uV3VWSnc1OVl2dFEwWTliWDc0alB2UkduYV9tcEpvZWh3ck11QldwRnF2RmU3clJINjk2NTZmT1JDQktKamR2aw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "Nghệ An 24h",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Tiệm tóc bị cõi mạng chỉ trích vì lạm dụng content gợi cảm câu tương tác",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, tiệm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3VXcEhDXzFhUFNKTXI2UmstSEkybUpFd3IxUGFSc3ZJR2JQTktWaVR3RWU2eUNsT3V1V1BHc1Y0RkhZZVhqXzh4MVRaMURVVDdmS0lGdmt1cmdVd3B0V19lbWZ0dnZiU0JIWlM5YWF3b1k1b2ljUnp5VDh4SjZHSHJndERDLWFTYUhoM1RFbWE4SUUwdU5kNE9hNGRTUmpPREd6MjE3U1BCUQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tiệm tóc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Ba màu nhuộm hợp mùa lạnh, giúp giấu nhẹm tóc bạc",
-   "s": "Tóc nhuộm highlight hay các gam màu nâu đều phù hợp nhuộm khi thời tiết chuyển lạnh vừa giúp diện mạo thêm mới mẻ vừa hạn chế tóc bạc lộ rõ.",
-   "w": "Tin trong nước. Liên quan tới tóc, tóc bạc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/ba-mau-nhuom-hop-mua-lanh-giup-giau-nhem-toc-bac-5144191.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "tóc bạc"
-   ]
-  },
-  {
-   "d": "2026-11-13",
-   "src": "VnExpress · Sức khỏe",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Tại sao ăn uống lành mạnh vẫn rụng tóc?",
-   "s": "Tôi ăn uống đầy đủ, ưu tiên rau xanh, kết hợp thói quen sinh hoạt lành mạnh nhưng tại sao rụng tóc không giảm? (Xuân Thy, Cần Thơ)",
-   "w": "Tin trong nước. Liên quan tới tóc, rụng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://vnexpress.net/tai-sao-an-uong-lanh-manh-van-rung-toc-5144144.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "rụng tóc"
    ]
   }
  ]

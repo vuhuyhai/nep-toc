@@ -1,7 +1,7 @@
 {
- "capNhatLuc": "2026-12-16T11:30:49.315Z",
+ "capNhatLuc": "2026-12-17T05:17:43.060Z",
  "soTin": 480,
- "tinMoiLanNay": 15,
+ "tinMoiLanNay": 8,
  "theoNhom": {
   "nghe": 120,
   "khoahoc": 120,
@@ -67,6 +67,21 @@
  "tin": [
   {
    "d": "2026-12-16",
+   "src": "American Salon",
+   "hang": "Nghề",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "How To: Create an Effortless Infinity Bun for the Holidays",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR21aVnN1S2ZEbnBKakN3Yk9aeEg0Z3NXenBsQ1BZZzR2T3R2V3BzOF93TXNHVDcwVW1jSWtFS2dTckM3SHM2dmp6cFZWS1g2MDVTbnJmMThaejg4eFhTMEIxQzJCU2FIamZJSHBsM2NJek5ueW5qeThaaWg3NzdubFFEOFFkUQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
+   ]
+  },
+  {
+   "d": "2026-12-16",
    "src": "Cosmetics Business",
    "hang": "Nghề",
    "g": "nghe",
@@ -79,6 +94,21 @@
    "khoa": [
     "hair",
     "hair care"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "src": "EALING.NEWS",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "West Ealing salon hosts The Avenue’s 26th Christmas party",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXVwSmliQlIzN2t3T3U4dFR6VnZfUWNCZ3lUU1Z0OEZ2aExJd1ZZbllvV0dtRG45ejNwSDRSWm5uSWVzUDlKb2tiaUkyazJDVno4aV9oc2F1T3FqNFJ1RDdteUg1Wk9haTdOWTl6ZmFnMkhjOVRMRWJBLXRRcF9uaFlCWU9VVWt5LTBaeV9qUDRYU3o1?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "salon"
    ]
   },
   {
@@ -103,10 +133,10 @@
    "hang": "Nghề",
    "g": "nghe",
    "imp": "thap",
-   "t": "5 Questions With: Shani Lechan, Founder of Shani Wigs & Éclair",
+   "t": "AACS Shortlisted for “Best in a Crisis” by PRWeek Awards",
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTl0ODlUSUR3RVFlWjFZU1JEWjVQcDdacWd2R3QzSDJKVm5ZdjRCU05sWU5sblg2N0xQRks5QXJhbmg5SS1kbm8wd3dCRzlacDg2UFVtckgyRU1PQUN2ZTE4aWRSWk1WcGVJS0lrODhzNldkQmZBMUt1eVRLZnVFcGtZT0JOcHc1cHlBTld5R1NwQXc?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjBkdC1UcjkyaWZPWF9LUlJtNWJsVjJQS0dCVHVMVGs5WlZNZXlWdzlxbW0wSGlydVRGRThCazR6Ny1kYTlXdHA1SGs0MTNYUzg2WlUzVzgzVmltWHpxWW9ET3M2TVk2dmNDZUxFZURxa0hkSWpCZ0t0bktrc29nYXlIYjl2eHYwZHc?oc=5",
    "khongPT": false,
    "khoa": [
     "salon"
@@ -164,10 +194,10 @@
    "hang": "Nghề",
    "g": "nghe",
    "imp": "thap",
-   "t": "AACS Shortlisted for “Best in a Crisis” by PRWeek Awards",
+   "t": "5 Questions With: Shani Lechan, Founder of Shani Wigs & Éclair",
    "s": "",
    "w": "Tin nghề và vận hành salon. Liên quan tới salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjBkdC1UcjkyaWZPWF9LUlJtNWJsVjJQS0dCVHVMVGs5WlZNZXlWdzlxbW0wSGlydVRGRThCazR6Ny1kYTlXdHA1SGs0MTNYUzg2WlUzVzgzVmltWHpxWW9ET3M2TVk2dmNDZUxFZURxa0hkSWpCZ0t0bktrc29nYXlIYjl2eHYwZHc?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTl0ODlUSUR3RVFlWjFZU1JEWjVQcDdacWd2R3QzSDJKVm5ZdjRCU05sWU5sblg2N0xQRks5QXJhbmg5SS1kbm8wd3dCRzlacDg2UFVtckgyRU1PQUN2ZTE4aWRSWk1WcGVJS0lrODhzNldkQmZBMUt1eVRLZnVFcGtZT0JOcHc1cHlBTld5R1NwQXc?oc=5",
    "khongPT": false,
    "khoa": [
     "salon"
@@ -379,6 +409,21 @@
   },
   {
    "d": "2026-12-10",
+   "src": "FOX 11 Los Angeles",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "Famous hairstylist reflects on his 40 year career and unique looks",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hairstylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbXNYUTZpSTB4NTJSRGhFdVVZcG16UlB5ZGNRSThPQUxPNXhiYlUyWVZlbHhuc1A1S2wwTl9IQTQtamNRUE5LUktYVHRGTkliVUVfamRDZ3c3UXA00gFiQVVfeXFMTnVBX1dqTEllS3FUZVlyekhVci00WVhqVHc2ZnRCLXYzb09HdVZDSF9WWENvSTRWTEhyV1Z2N0xCRkZjVmdCZEpEZnU0enVnWTd6QXR5N094TldqVlJWbGRMN0E?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hairstylist"
+   ]
+  },
+  {
+   "d": "2026-12-10",
    "src": "Hairdressers Journal",
    "hang": "Nghề",
    "g": "nghe",
@@ -391,21 +436,6 @@
    "khoa": [
     "hair",
     "stylist"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "src": "FOX 11 Los Angeles",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Famous hairstylist reflects on his 40 year career and unique looks",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hairstylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbXNYUTZpSTB4NTJSRGhFdVVZcG16UlB5ZGNRSThPQUxPNXhiYlUyWVZlbHhuc1A1S2wwTl9IQTQtamNRUE5LUktYVHRGTkliVUVfamRDZ3c3UXA00gFiQVVfeXFMTnVBX1dqTEllS3FUZVlyekhVci00WVhqVHc2ZnRCLXYzb09HdVZDSF9WWENvSTRWTEhyV1Z2N0xCRkZjVmdCZEpEZnU0enVnWTd6QXR5N094TldqVlJWbGRMN0E?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hairstylist"
    ]
   },
   {
@@ -1072,6 +1102,21 @@
     "salon",
     "client",
     "rebooking"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "src": "Honeycombers",
+   "hang": "Tổng hợp",
+   "g": "nghe",
+   "imp": "thap",
+   "t": "22 best hair salons in Singapore: From trendy haircuts to stunning blowouts",
+   "s": "",
+   "w": "Tin nghề và vận hành salon. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0VDBzcGFZZ3FJc0dmQTZxRVFHU1pmNEdSTFkwdWRBUndqRVdoZ2JoSFVWWXR0c0RDZUxOUHV1QkI3NVFYWU55VGFuLURJNUdpM28tRUo5MTZvTlI3a2FDandrWFBZQUhWZEtfcGZiQWNfNHZNNmt3?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
    ]
   },
   {
@@ -1910,52 +1955,6 @@
    ]
   },
   {
-   "d": "2026-11-24",
-   "src": "Cosmetics Business",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Is Grand Theft Auto 6 simply too hot for the beauty industry to handle?",
-   "s": "The launch of Grand Theft Auto 6 has absolutely everyone talking – apart from beauty. But given that the cosmetics industry is no stranger to a controversial collaboration, why are brands so hesitant to pull the trigger on one of gaming's biggest launches of the decade? CB investigates",
-   "w": "Tin nghề và vận hành salon. Liên quan tới beauty industry. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.cosmeticsbusiness.com/is-grand-theft-auto-6-simply-too-hot-for-beauty",
-   "khongPT": false,
-   "khoa": [
-    "beauty industry"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "src": "Cosmetics Business",
-   "hang": "Nghề",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "SharkNinja discontinues certain messaging following Dyson NAD challenges",
-   "s": "Claims around SharkNinja’s SilkiPro Straight Hair Straightener and Dryer were challenged by rival Dyson with the National Advertising Division (NAD) regulatory body in the US",
-   "w": "Tin nghề và vận hành salon. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.cosmeticsbusiness.com/sharkninja-discontinues-certain-messaging-dyson-nad-challenges",
-   "khongPT": false,
-   "khoa": [
-    "hair"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "src": "아시아경제",
-   "hang": "Tổng hợp",
-   "g": "nghe",
-   "imp": "thap",
-   "t": "Account Down 50%, Haircut Half Off... Salon Offers \"Stocks/Crypto -50%\" Promotion Amid Market Rout",
-   "s": "",
-   "w": "Tin nghề và vận hành salon. Liên quan tới haircut, salon. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90OWREaTVOTnJvWU1TeGxNbWIwVDFkOFlGRWxVV3BrZjZDYlVtTjFzZ1pYTzY4UUR4WGY4RmhfcVgzOHVVX3U4bnZiQ3dJSGwtdndYVW1FcGhPLV92ak9UNTJkUnc3bk40R0x6YUpCeWZRY2tnLTZuTmp2WQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "haircut",
-    "salon"
-   ]
-  },
-  {
    "d": "2026-12-16",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
@@ -1975,21 +1974,6 @@
   },
   {
    "d": "2026-12-15",
-   "src": "Wiley: International Journal of Dermatology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Topical Ruxolitinib for Scalp Lichen Planopilaris in Patients Treated for Vitiligo: A Six‐Patient 12‐Week Observational Case Series",
-   "s": "International Journal of Dermatology, EarlyView.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70820?af=R",
-   "khongPT": false,
-   "khoa": [
-    "scalp"
-   ]
-  },
-  {
-   "d": "2026-12-15",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
    "g": "khoahoc",
@@ -2001,21 +1985,6 @@
    "khongPT": false,
    "khoa": [
     "scalp"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "src": "HCPLive",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
    ]
   },
   {
@@ -2039,6 +2008,21 @@
    "hang": "Tổng hợp",
    "g": "khoahoc",
    "imp": "thap",
+   "t": "How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "src": "HCPLive",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
    "t": "Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata",
    "s": "",
    "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
@@ -2046,6 +2030,21 @@
    "khongPT": false,
    "khoa": [
     "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "src": "Wiley: International Journal of Dermatology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Topical Ruxolitinib for Scalp Lichen Planopilaris in Patients Treated for Vitiligo: A Six‐Patient 12‐Week Observational Case Series",
+   "s": "International Journal of Dermatology, EarlyView.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới scalp. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70820?af=R",
+   "khongPT": false,
+   "khoa": [
+    "scalp"
    ]
   },
   {
@@ -2066,25 +2065,6 @@
   },
   {
    "d": "2026-12-12",
-   "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "cao",
-   "t": "Adjunctive Platelet‐Rich Plasma With Topical Minoxidil for Moderate‐to‐Severe Female Pattern Hair Loss: An Exploratory Randomized Controlled Trial",
-   "s": "Journal of Cosmetic Dermatology, Volume 25, Issue 12, December 2026.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: trial, randomized. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71375?af=R",
-   "khongPT": false,
-   "khoa": [
-    "trial",
-    "randomized",
-    "hair",
-    "hair loss",
-    "minoxidil"
-   ]
-  },
-  {
-   "d": "2026-12-12",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
    "g": "khoahoc",
@@ -2100,20 +2080,22 @@
    ]
   },
   {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
    "imp": "cao",
-   "t": "Efficacy and Safety of Microneedling Versus Nano‐Microneedling at Varying Depths in Androgenetic Alopecia: A Comparative Study",
+   "t": "Adjunctive Platelet‐Rich Plasma With Topical Minoxidil for Moderate‐to‐Severe Female Pattern Hair Loss: An Exploratory Randomized Controlled Trial",
    "s": "Journal of Cosmetic Dermatology, Volume 25, Issue 12, December 2026.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: study. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71289?af=R",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: trial, randomized. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71375?af=R",
    "khongPT": false,
    "khoa": [
-    "study",
-    "alopecia",
-    "androgenetic"
+    "trial",
+    "randomized",
+    "hair",
+    "hair loss",
+    "minoxidil"
    ]
   },
   {
@@ -2149,6 +2131,23 @@
   },
   {
    "d": "2026-12-11",
+   "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "cao",
+   "t": "Efficacy and Safety of Microneedling Versus Nano‐Microneedling at Varying Depths in Androgenetic Alopecia: A Comparative Study",
+   "s": "Journal of Cosmetic Dermatology, Volume 25, Issue 12, December 2026.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: study. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71289?af=R",
+   "khongPT": false,
+   "khoa": [
+    "study",
+    "alopecia",
+    "androgenetic"
+   ]
+  },
+  {
+   "d": "2026-12-11",
    "src": "Yahoo Lifestyle Canada",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -2162,6 +2161,51 @@
     "dermatologist",
     "hair",
     "hair loss"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "src": "Cureus",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Alopecia Areata as a Clue to the Diagnosis of Non-classical Celiac Disease",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "src": "The American Journal of Managed Care",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "src": "The American Journal of Managed Care",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
    ]
   },
   {
@@ -2274,51 +2318,6 @@
    "khongPT": false,
    "khoa": [
     "hair"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "src": "Cureus",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Alopecia Areata as a Clue to the Diagnosis of Non-classical Celiac Disease",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "src": "The American Journal of Managed Care",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "src": "The American Journal of Managed Care",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
    ]
   },
   {
@@ -2435,6 +2434,21 @@
   },
   {
    "d": "2026-12-03",
+   "src": "The American Journal of Managed Care",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "alopecia"
+   ]
+  },
+  {
+   "d": "2026-12-03",
    "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
@@ -2521,21 +2535,6 @@
   },
   {
    "d": "2026-12-03",
-   "src": "The American Journal of Managed Care",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới alopecia. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-12-03",
    "src": "Bioengineer.org",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -2552,7 +2551,7 @@
   },
   {
    "d": "2026-12-02",
-   "src": "South China Morning Post",
+   "src": "SCMP",
    "hang": "Tổng hợp",
    "g": "khoahoc",
    "imp": "thap",
@@ -2713,7 +2712,7 @@
    ]
   },
   {
-   "d": "2026-11-29",
+   "d": "2026-11-28",
    "src": "Dermatology Times",
    "hang": "Chuyên trang",
    "g": "khoahoc",
@@ -2842,6 +2841,22 @@
   },
   {
    "d": "2026-11-26",
+   "src": "BioTechniques",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "Brushing your way to thicker hair? Electric comb promotes rapid hair regrowth in bald mice",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair regrowth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "hair regrowth"
+   ]
+  },
+  {
+   "d": "2026-11-26",
    "src": "Wiley: Journal of the European Academy of Dermatology and Venereology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
@@ -2884,22 +2899,6 @@
    "khongPT": false,
    "khoa": [
     "hair"
-   ]
-  },
-  {
-   "d": "2026-11-26",
-   "src": "BioTechniques",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "Brushing your way to thicker hair? Electric comb promotes rapid hair regrowth in bald mice",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair regrowth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "hair regrowth"
    ]
   },
   {
@@ -3074,6 +3073,22 @@
   },
   {
    "d": "2026-11-24",
+   "src": "WIRED",
+   "hang": "Tổng hợp",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "In the Name of Science, I Tested a Laser Helmet for Hair Regrowth on My Husband",
+   "s": "",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair regrowth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56dTZWcW9rbC15ZENmNm5xRERXLUJFSDZMXzE0ZVM5azJycmhDa3RyZG1EMmMtR1diY0htRGJMa1B3dEdJWHJHOHRJZXpxZUFGVFRKaHUzUGx1OWRvX2RFZUlrb3pYWEJZb2pIQndqMktrUzFzRjl3ZA?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "hair regrowth"
+   ]
+  },
+  {
+   "d": "2026-11-24",
    "src": "Wiley: Journal of Cosmetic Dermatology: Table of Contents",
    "hang": "Học thuật",
    "g": "khoahoc",
@@ -3088,22 +3103,6 @@
     "randomized",
     "scalp",
     "sebum"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "src": "WIRED",
-   "hang": "Tổng hợp",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "In the Name of Science, I Tested a Laser Helmet for Hair Regrowth on My Husband",
-   "s": "",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, hair regrowth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56dTZWcW9rbC15ZENmNm5xRERXLUJFSDZMXzE0ZVM5azJycmhDa3RyZG1EMmMtR1diY0htRGJMa1B3dEdJWHJHOHRJZXpxZUFGVFRKaHUzUGx1OWRvX2RFZUlrb3pYWEJZb2pIQndqMktrUzFzRjl3ZA?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "hair regrowth"
    ]
   },
   {
@@ -3173,22 +3172,6 @@
   },
   {
    "d": "2026-11-21",
-   "src": "Wiley: Journal of the European Academy of Dermatology and Venereology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "cao",
-   "t": "Oral Janus kinase inhibitor switching in alopecia areata: A systematic review and meta‐analysis",
-   "s": "Journal of the European Academy of Dermatology and Venereology, EarlyView.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: systematic review. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.70866?af=R",
-   "khongPT": false,
-   "khoa": [
-    "systematic review",
-    "alopecia"
-   ]
-  },
-  {
-   "d": "2026-11-21",
    "src": "South China Morning Post",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -3202,6 +3185,22 @@
     "study",
     "hair",
     "hair growth"
+   ]
+  },
+  {
+   "d": "2026-11-21",
+   "src": "Wiley: Journal of the European Academy of Dermatology and Venereology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "cao",
+   "t": "Oral Janus kinase inhibitor switching in alopecia areata: A systematic review and meta‐analysis",
+   "s": "Journal of the European Academy of Dermatology and Venereology, EarlyView.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Có tín hiệu bằng chứng: systematic review. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.70866?af=R",
+   "khongPT": false,
+   "khoa": [
+    "systematic review",
+    "alopecia"
    ]
   },
   {
@@ -3349,7 +3348,7 @@
   },
   {
    "d": "2026-11-18",
-   "src": "South China Morning Post",
+   "src": "SCMP",
    "hang": "Tổng hợp",
    "g": "khoahoc",
    "imp": "cao",
@@ -3463,22 +3462,6 @@
   },
   {
    "d": "2026-11-16",
-   "src": "Wiley: International Journal of Dermatology: Table of Contents",
-   "hang": "Học thuật",
-   "g": "khoahoc",
-   "imp": "thap",
-   "t": "JAK Inhibitor Combined With Laser Hair Removal for Extensive Refractory Folliculitis Decalvans",
-   "s": "International Journal of Dermatology, EarlyView.",
-   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, folliculitis. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70793?af=R",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "folliculitis"
-   ]
-  },
-  {
-   "d": "2026-11-16",
    "src": "The American Journal of Managed Care",
    "hang": "Tổng hợp",
    "g": "khoahoc",
@@ -3507,6 +3490,22 @@
     "hair",
     "hair growth",
     "alopecia"
+   ]
+  },
+  {
+   "d": "2026-11-16",
+   "src": "Wiley: International Journal of Dermatology: Table of Contents",
+   "hang": "Học thuật",
+   "g": "khoahoc",
+   "imp": "thap",
+   "t": "JAK Inhibitor Combined With Laser Hair Removal for Extensive Refractory Folliculitis Decalvans",
+   "s": "International Journal of Dermatology, EarlyView.",
+   "w": "Bài nghiên cứu hoặc tin khoa học. Liên quan tới hair, folliculitis. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://onlinelibrary.wiley.com/doi/10.1111/ijd.70793?af=R",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "folliculitis"
    ]
   },
   {
@@ -4122,6 +4121,21 @@
   },
   {
    "d": "2026-12-10",
+   "src": "Geo News",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "Taylor Swift brings back 2000s hair trend in stunning new look",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjNWdWlPY2hNNWJpaUNPTWdaU2xkWDZDNktxUFF1dXRYTGdGdjlPclI1RWVPWXNSMVR1RUV5b2syTVFlYWhOb2ZRc2tpMEY5ZVVSNjhEc0U5UElHQ2pVd3hHaEtUT2Rna3RPekx2TG1Zdy1uSlhjX1FjSUxFbUhQaXhYZ016TFN5WHVMNDhrMXhaSmRlRkZJbkxwMA?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair"
+   ]
+  },
+  {
+   "d": "2026-12-10",
    "src": "Cosmopolitan",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4294,22 +4308,6 @@
   },
   {
    "d": "2026-12-07",
-   "src": "Woman's World",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "The 5 Best Shampoos for Thinning Hair After 50—Plus What To Skip",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzVCeVVWYWVGOElvZ0ZacTc5eHZnMkFnQzRuQjRkMjlwcmFpM09NdEt4czI2clZSdGlBUnBwcFU5cmNKWlRCU0MxRHVIWGVRZmx0UWtmQ2l2ZThyeGNhUjBEZVJRLWJpMmpjVThJVXFjY25TckRaY1lybk9HZzUwRS0xOUhKaXJOelBUc1V4dWhfSkd0YXhpMG9VM3MxUQ?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "thinning hair"
-   ]
-  },
-  {
-   "d": "2026-12-07",
    "src": "Allure",
    "hang": "Tạp chí",
    "g": "xuhuong",
@@ -4368,6 +4366,22 @@
    "khoa": [
     "hair",
     "hair color"
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "src": "Woman's World",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "The 5 Best Shampoos for Thinning Hair After 50—Plus What To Skip",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzVCeVVWYWVGOElvZ0ZacTc5eHZnMkFnQzRuQjRkMjlwcmFpM09NdEt4czI2clZSdGlBUnBwcFU5cmNKWlRCU0MxRHVIWGVRZmx0UWtmQ2l2ZThyeGNhUjBEZVJRLWJpMmpjVThJVXFjY25TckRaY1lybk9HZzUwRS0xOUhKaXJOelBUc1V4dWhfSkd0YXhpMG9VM3MxUQ?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "thinning hair"
    ]
   },
   {
@@ -4466,6 +4480,22 @@
   },
   {
    "d": "2026-12-04",
+   "src": "Daily Express",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "Woman's thinning hair 'doubled in length' after using £14 serum from British brand",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkh4alNTN0ZxZU9ndERuTmxHVHlSa1lWTHRxV3dKQWpDdV9QYmRnVmRrYWRXY1FLeWF0ckROMC1tQzJ6OHVUcUcxemdPTjIzcDNwX1dMOFpvcWl3d0hyTHRzcHY1Q3BhcThFS2l0YUNYYllQdE9pTVVVbjBBOHZUbkdyU21RTWwtYlBsd0N1UdIBlAFBVV95cUxQYzZLRXR0dktmdzVOOGhobER4SWF0Q1RaUnBWQW8xWlREWGsycWtPejViWHp3MmVXY3h0dElGY2VOdHJVdHBuU2lYdDlHTzdXWXo3Yk9vTm9HRFpqVVV4LUtaa1l6SkRlckJudmtVOTRBZERBWWhYTDFvVVRZY1VVbGhXX2NYSDdNb3RrcHFkemQyU3BK?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "thinning hair"
+   ]
+  },
+  {
+   "d": "2026-12-04",
    "src": "Byrdie",
    "hang": "Tạp chí",
    "g": "xuhuong",
@@ -4509,22 +4539,6 @@
    "khongPT": false,
    "khoa": [
     "hair"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "src": "Daily Express",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "Woman's thinning hair 'doubled in length' after using £14 serum from British brand",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, thinning hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkh4alNTN0ZxZU9ndERuTmxHVHlSa1lWTHRxV3dKQWpDdV9QYmRnVmRrYWRXY1FLeWF0ckROMC1tQzJ6OHVUcUcxemdPTjIzcDNwX1dMOFpvcWl3d0hyTHRzcHY1Q3BhcThFS2l0YUNYYllQdE9pTVVVbjBBOHZUbkdyU21RTWwtYlBsd0N1UdIBlAFBVV95cUxQYzZLRXR0dktmdzVOOGhobER4SWF0Q1RaUnBWQW8xWlREWGsycWtPejViWHp3MmVXY3h0dElGY2VOdHJVdHBuU2lYdDlHTzdXWXo3Yk9vTm9HRFpqVVV4LUtaa1l6SkRlckJudmtVOTRBZERBWWhYTDFvVVRZY1VVbGhXX2NYSDdNb3RrcHFkemQyU3BK?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "thinning hair"
    ]
   },
   {
@@ -4684,21 +4698,6 @@
   },
   {
    "d": "2026-12-01",
-   "src": "Elle · Làm đẹp",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "How to Get French Girl Bangs, According to a Paris Hairstylist",
-   "s": "The chic fringe is all about natural movement, soft ends, and resisting the urge to overstyle.",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hairstylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.elle.com/beauty/a74533893/french-girl-bangs-hairstyle-trend/",
-   "khongPT": false,
-   "khoa": [
-    "hairstylist"
-   ]
-  },
-  {
-   "d": "2026-12-01",
    "src": "Yahoo",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4714,21 +4713,6 @@
   },
   {
    "d": "2026-12-01",
-   "src": "ELLE",
-   "hang": "Tổng hợp",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "The 'Choppy Pixie' Is Making A Comeback: 5 Ways To Style The Polished Haircut Now",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemRrc0c2OFdLNUpVaUx6QlJKNnc5QmxSMG5FUU1rZEdvTTJyeWEwckJvU0I5TUpMR2JNbjV6THhiUnVFWUsxZ29HTXZWZmRGYmdUQXNZNjNCaVJPd3JDN09FZk1XM1h5MDVURXRvWVhtbkRtdVhqZUgzN21zZ0NzMUZmaHdKelk?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "haircut"
-   ]
-  },
-  {
-   "d": "2026-12-01",
    "src": "Woman's World",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4740,6 +4724,36 @@
    "khongPT": false,
    "khoa": [
     "stylist"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "How to Get French Girl Bangs, According to a Paris Hairstylist",
+   "s": "The chic fringe is all about natural movement, soft ends, and resisting the urge to overstyle.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hairstylist. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/a74533893/french-girl-bangs-hairstyle-trend/",
+   "khongPT": false,
+   "khoa": [
+    "hairstylist"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "src": "ELLE",
+   "hang": "Tổng hợp",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "The 'Choppy Pixie' Is Making A Comeback: 5 Ways To Style The Polished Haircut Now",
+   "s": "",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới haircut. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemRrc0c2OFdLNUpVaUx6QlJKNnc5QmxSMG5FUU1rZEdvTTJyeWEwckJvU0I5TUpMR2JNbjV6THhiUnVFWUsxZ29HTXZWZmRGYmdUQXNZNjNCaVJPd3JDN09FZk1XM1h5MDVURXRvWVhtbkRtdVhqZUgzN21zZ0NzMUZmaHdKelk?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "haircut"
    ]
   },
   {
@@ -4774,22 +4788,6 @@
   },
   {
    "d": "2026-11-30",
-   "src": "Elle · Làm đẹp",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "thap",
-   "t": "CurrentBody’s Cult-Favorite LED Devices Are on Major Sale for Cyber Monday",
-   "s": "Save more than $400 on red light masks, hair growth helmets, and more.",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, hair growth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://www.elle.com/beauty/makeup-skin-care/a74564851/currentbody-black-friday-cyber-monday-sale-2026/",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "hair growth"
-   ]
-  },
-  {
-   "d": "2026-11-30",
    "src": "Medianet News Hub",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -4820,6 +4818,22 @@
    "khoa": [
     "scalp",
     "dandruff"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "src": "Elle · Làm đẹp",
+   "hang": "Tạp chí",
+   "g": "xuhuong",
+   "imp": "thap",
+   "t": "CurrentBody’s Cult-Favorite LED Devices Are on Major Sale for Cyber Monday",
+   "s": "Save more than $400 on red light masks, hair growth helmets, and more.",
+   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair, hair growth. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://www.elle.com/beauty/makeup-skin-care/a74564851/currentbody-black-friday-cyber-monday-sale-2026/",
+   "khongPT": false,
+   "khoa": [
+    "hair",
+    "hair growth"
    ]
   },
   {
@@ -4964,7 +4978,7 @@
    ]
   },
   {
-   "d": "2026-11-29",
+   "d": "2026-11-28",
    "src": "The Mirror",
    "hang": "Tổng hợp",
    "g": "xuhuong",
@@ -5745,34 +5759,52 @@
    ]
   },
   {
-   "d": "2026-11-17",
-   "src": "Byrdie",
-   "hang": "Tạp chí",
-   "g": "xuhuong",
-   "imp": "vua",
-   "t": "12 Wavy Hair Tips for Your Most Defined, Healthy Texture Yet",
-   "s": "",
-   "w": "Tin xu hướng và thói quen của khách. Liên quan tới hair. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnS2VMaE5uWEJCVE5LS0pQR1BGdlM5LUt3RERCem1Ua2w2WURuLWtYWThpeXdKOFVrZFV0Z3NKemFZR0trcnVhUTBZc2xSM1ZHMDB1bmZqM1pjYlRWeVE?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hair",
-    "tips"
-   ]
-  },
-  {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "src": "Eva.vn",
    "hang": "Việt Nam",
    "g": "vn",
    "imp": "thap",
-   "t": "Sao Việt 24h: Phan Hiển công khai nịnh Khánh Thi giữa dàn hoa hậu; Đông Nhi khoe con gái út tóc vàng xinh như búp bê",
+   "t": "Thêm thứ gia vị quen thuộc này vào nước gội đầu, tóc chị em lâu bết, bồng bềnh hơn",
    "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2s0SjJ4SzZfMGJVZVZBZ1FVS2JzR19OVkVzNExvWEdDVGNRZW5UR0Y4OEk1eEpJSDZ6RlN4dTNBWUtlVWNzalUxR1dSeFRhN1YtWS1TeDhEbGRSOXJnSTczOVFJLWozWmc5SW9oOHRaQndlSGw2WEt0WUdYS1I4R0hNOThLN05iSklsbmlfVkhSeVZfa0NSdFEteHdUMEV4aVU1RDdlakVzR1Byd2hNeHdCcGZ5MGxaUlVOaEUzWmdTaTZtT1VQczNkeTF6dWtMeHhDZVBDaTUyUG5EWXBueGpaa2NNOHNtZWc?oc=5",
+   "w": "Tin trong nước. Liên quan tới tóc, gội đầu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdm1LN2NoS2V3eGJGX3o3OFlzcTVsYWdnMWdraUl0Y0NSbUkyem1GZXB4RVVkTnJlTWtPSG4yVk9XSVdXcHF1ZGFoVWNadjhJVE10VnYxdTdhb19SUm41NEluS296ZnMybVFDWEhpNm1OTWRnWnFmLTMtRHdMX2Y0MlBkMF82SHU1TDhpcElmRXFWelpBS0l2bjdPdnppYzlLTHBIQjdLT3lhRkFKb1Rmajg4QUp0Zw?oc=5",
    "khongPT": false,
    "khoa": [
-    "tóc"
+    "tóc",
+    "gội đầu"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "5 việc làm thường xuyên giúp tóc bớt gãy rụng",
+   "s": "Duy trì chế độ ăn đủ chất, gội đầu đúng cách, hạn chế tạo kiểu bằng nhiệt và ngủ đủ giấc giúp tóc chắc khỏe, giảm gãy rụng.",
+   "w": "Tin trong nước. Liên quan tới tóc, tạo kiểu, gội đầu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/5-viec-lam-thuong-xuyen-giup-toc-bot-gay-rung-5156901.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "tạo kiểu",
+    "gội đầu"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "src": "VTVgo",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Chú ý mất cân bằng Hormone: Có thể gây rụng tóc!",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, rụng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tTTZEOGRsbWlQdFVsT0VydlpadHlPSWY4bkhLQlM5TW42MTJKWDA1NWhmRXRMa3RkeElWYTBSTFo?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "rụng tóc"
    ]
   },
   {
@@ -5785,6 +5817,21 @@
    "s": "",
    "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamtIZklQTjNCbUZlX2kxYkF1N25neVU2QlR5dktCVDFHV1NrQkdzeUF6OFJPVGVMQ1ZpUWVPazFRVm9xWmhvTHVuT0FtZFlRMEpfSXdBVElJOVF0a2ZXcjU0WUNoSldzRy03aWd3WWFGa3dLbC1xOGZZamlNWXF0XzRoajlnamo4U3JhR1dRYXR4Nngxa3h5aEs2ZEJpVXhHZS11U0g2WU9BRFQ3X0toQzUyMURidGoxSlhSY3l5X1FZRnV2Rkg3cWRPenNiTWxsdXd4S0c3OWZQS2hfY2lycENYelJOZDR2SGdpbGJPRUc?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "src": "Eva.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Sao Việt 24h: Phan Hiển công khai nịnh Khánh Thi giữa dàn hoa hậu; Đông Nhi khoe con gái út tóc vàng xinh như búp bê",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2s0SjJ4SzZfMGJVZVZBZ1FVS2JzR19OVkVzNExvWEdDVGNRZW5UR0Y4OEk1eEpJSDZ6RlN4dTNBWUtlVWNzalUxR1dSeFRhN1YtWS1TeDhEbGRSOXJnSTczOVFJLWozWmc5SW9oOHRaQndlSGw2WEt0WUdYS1I4R0hNOThLN05iSklsbmlfVkhSeVZfa0NSdFEteHdUMEV4aVU1RDdlakVzR1Byd2hNeHdCcGZ5MGxaUlVOaEUzWmdTaTZtT1VQczNkeTF6dWtMeHhDZVBDaTUyUG5EWXBueGpaa2NNOHNtZWc?oc=5",
    "khongPT": false,
    "khoa": [
     "tóc"
@@ -5854,22 +5901,6 @@
    "khoa": [
     "chuyên gia",
     "hói"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "src": "VTVgo",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Chú ý mất cân bằng Hormone: Có thể gây rụng tóc!",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, rụng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tTTZEOGRsbWlQdFVsT0VydlpadHlPSWY4bkhLQlM5TW42MTJKWDA1NWhmRXRMa3RkeElWYTBSTFo?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "rụng tóc"
    ]
   },
   {
@@ -6094,21 +6125,6 @@
   },
   {
    "d": "2026-12-13",
-   "src": "CafeF",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Thức khuya chạy deadline, nam nhân viên IT 25 tuổi hói đầu như bố ngoài 50",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkNqU2Z2cHdBMXh1Vk4xaFJRZHJWbkFYT1UyOXctdktXaU4wU1NqOVN4SEJGbnVlUk1tME1Wa1pYRFhMNVZ0MEhlSEtlWVR3OFBqbXgtaG50NjFBd0M0T2tiTWg0RFRmamVIR2N0VU1iNnJjdE4xbTFCR1ZVZFJPTHFtc0RrWTNPS2JTQWZIWEM1TXk2SURxQUdwcUdzcHhKd21WWnFNT1FramZKa0lpRkNGdw?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "hói"
-   ]
-  },
-  {
-   "d": "2026-12-13",
    "src": "Gia đình & Xã hội",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6120,6 +6136,21 @@
    "khongPT": false,
    "khoa": [
     "bác sĩ",
+    "hói"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "src": "vtcnews.vn",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Thức khuya chạy deadline, nam nhân viên IT 25 tuổi hói đầu như bố ngoài 50",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới hói. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVjhvcXhyZHdwMmg1elJSZW52aW9Sa0Jpb1B3TkliWnlwZDVuUFVaSHJYUFBTSGRjU3dqWFN6bWxaZC1WVWxlaTJPOWExdFJWU0haZE5oVG9iSW1iOXVSRTBwTWN4SDFzTndlNG5qWGJTcjJlNGs1dEpnTXRGT2lzd1RQLW9hZVY5UllqWEdOaFpuU09GUmJlLTJ2SEhWdUF0VTlBbWpPYTVGSFk?oc=5",
+   "khongPT": false,
+   "khoa": [
     "hói"
    ]
   },
@@ -6276,6 +6307,22 @@
    "khongPT": false,
    "khoa": [
     "gội đầu"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "src": "스타뉴스",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "54 tuổi Lee Yoon-seok phải không? Bị sốc vì rụng tóc, ngoại hình \"mẹ tôi đã khóc\" tình hình gần đây [Vấn đề Sao]",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, rụng tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82NWJTWUlNS0ozbGlmOFBOZEU5VGpVVk9ORzNuLXJSME1OS0hHSlZiSnhZb0dKVFRWVDJUcFFrcWZNLWJNd0d0RUpsUkF1aW1PN29NVE1oTDhmb1BhU2pMcUw1SWhHbV9QN2haenpWbHFWamIzV3Jr?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "rụng tóc"
    ]
   },
   {
@@ -6498,23 +6545,6 @@
   },
   {
    "d": "2026-12-08",
-   "src": "Tạp chí Doanh nghiệp và Hội nhập",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "vua",
-   "t": "CELVION ra mắt thương hiệu dầu gội sạch gàu",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới dầu gội, gàu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0pZdk9wUkZPbXNvQzA4LUFlQlpFUXVHTmJfOUdpblNQNHNrOU52cXlacnU0Y2wwQVVxVlZ3MlNWTU9ZeDVXd3dVeUM3bkVPY2c3aHFhZGd5ZHE4bDREbzNQRlp1QnhoemI1bTJmU3lxNE1neUo3czBzb20zUlM4ZWlmQnFJb1BXU3VUOFdR?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "dầu gội",
-    "gàu",
-    "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-08",
    "src": "Ngôi Sao · Làm đẹp",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6556,6 +6586,23 @@
    "khongPT": false,
    "khoa": [
     "tóc"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "src": "Tạp chí Doanh nghiệp và Hội nhập",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "vua",
+   "t": "CELVION ra mắt thương hiệu dầu gội sạch gàu",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới dầu gội, gàu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0pZdk9wUkZPbXNvQzA4LUFlQlpFUXVHTmJfOUdpblNQNHNrOU52cXlacnU0Y2wwQVVxVlZ3MlNWTU9ZeDVXd3dVeUM3bkVPY2c3aHFhZGd5ZHE4bDREbzNQRlp1QnhoemI1bTJmU3lxNE1neUo3czBzb20zUlM4ZWlmQnFJb1BXU3VUOFdR?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "dầu gội",
+    "gàu",
+    "thương hiệu"
    ]
   },
   {
@@ -6792,6 +6839,22 @@
   },
   {
    "d": "2026-12-05",
+   "src": "Tuổi Trẻ Cười",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "Mẹ 3 con Nhã Phương nhuộm tóc cam, lên đồ cá tính tuổi 36",
+   "s": "",
+   "w": "Tin trong nước. Liên quan tới tóc, nhuộm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmswS0R1RHM1QlF4YWU0U0hLa0psZEdiVmd6NVd4VmxrQ0RwUWhybWRoRmJBa2VwSU9SQTFmYkxydGRYbnVMMkFTMHZYZFNHcUJOajQzcTZNY1lSVFlxc1dBZGZDMl9vZWtWUkRHWTNVNWc0UWEyR3dLejhYTldPU3VVTWdzRG0tUDdVSGdaRmk2QWU1MFVFTklGSzFKVjRfdGVFT2xn?oc=5",
+   "khongPT": false,
+   "khoa": [
+    "tóc",
+    "nhuộm tóc"
+   ]
+  },
+  {
+   "d": "2026-12-05",
    "src": "Ngôi Sao VN – Chuyển động cùng Sao",
    "hang": "Việt Nam",
    "g": "vn",
@@ -6803,22 +6866,6 @@
    "khongPT": false,
    "khoa": [
     "bác sĩ",
-    "tóc",
-    "nhuộm tóc"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "src": "Tuổi Trẻ Cười",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Mẹ 3 con Nhã Phương nhuộm tóc cam, lên đồ cá tính tuổi 36",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, nhuộm tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmswS0R1RHM1QlF4YWU0U0hLa0psZEdiVmd6NVd4VmxrQ0RwUWhybWRoRmJBa2VwSU9SQTFmYkxydGRYbnVMMkFTMHZYZFNHcUJOajQzcTZNY1lSVFlxc1dBZGZDMl9vZWtWUkRHWTNVNWc0UWEyR3dLejhYTldPU3VVTWdzRG0tUDdVSGdaRmk2QWU1MFVFTklGSzFKVjRfdGVFT2xn?oc=5",
-   "khongPT": false,
-   "khoa": [
     "tóc",
     "nhuộm tóc"
    ]
@@ -7217,21 +7264,6 @@
   },
   {
    "d": "2026-11-28",
-   "src": "Ngôi Sao · Làm đẹp",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
-   "s": "Song Hye Kyo thường chọn những kiểu tóc gọn gàng, mềm mại như bob ôm mặt, uốn cụp giúp diện mạo trẻ trung mà vẫn thanh lịch.",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://ngoisao.vnexpress.net/4-kieu-toc-giup-song-hye-kyo-tre-trung-thanh-lich-o-tuoi-45-5149885.html",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-28",
    "src": "Laodong.vn",
    "hang": "Việt Nam",
    "g": "vn",
@@ -7244,6 +7276,21 @@
    "khoa": [
     "tóc",
     "tiệm tóc"
+   ]
+  },
+  {
+   "d": "2026-11-28",
+   "src": "Ngôi Sao · Làm đẹp",
+   "hang": "Việt Nam",
+   "g": "vn",
+   "imp": "thap",
+   "t": "4 kiểu tóc giúp Song Hye Kyo trẻ trung, thanh lịch ở tuổi 45",
+   "s": "Song Hye Kyo thường chọn những kiểu tóc gọn gàng, mềm mại như bob ôm mặt, uốn cụp giúp diện mạo trẻ trung mà vẫn thanh lịch.",
+   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
+   "u": "https://ngoisao.vnexpress.net/4-kieu-toc-giup-song-hye-kyo-tre-trung-thanh-lich-o-tuoi-45-5149885.html",
+   "khongPT": false,
+   "khoa": [
+    "tóc"
    ]
   },
   {
@@ -7593,55 +7640,6 @@
    "khongPT": false,
    "khoa": [
     "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-21",
-   "src": "aFamily",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Panasonic ra mắt máy sấy tóc nanocare EH-NB70, tiếp nối hành trình 20 năm đổi mới công nghệ chăm sóc da đầu",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc, sấy tóc, da đầu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZm5WMXQzTkctbWhWZ2wwb01SRjV4N0VYWEhzTVEzRmFGMVAyUHRXblZXR1pGb0twbHVIQTBMOUc3YnJwRUpjcUFBWURkVnFuMGQwdFBJQnRIN21hc3p2cWtBdmZMNVNqVzNYQkhhTGRPNGt1cWU4bTRfNXpaYU9jMVFRUjVrYTJ4QlZaMEN5T3loVEdaeTRicVdNTDR2UU5vQU05anlsX1YyYzlVU242THVzT0FUZTRwQm00R1BYVWZLUFBudTVJYjdKLV9UX1JtTWQ0VjA3VnR5SjJ2TTlDT2dn?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "sấy tóc",
-    "da đầu"
-   ]
-  },
-  {
-   "d": "2026-11-21",
-   "src": "Eva.vn",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Tóc ngày càng thưa và dễ gãy rụng, chị em bổ sung 5 dưỡng chất này để tóc chắc khỏe, bóng mượt hơn",
-   "s": "",
-   "w": "Tin trong nước. Liên quan tới tóc. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2o2ZmZDVXNJUC02V2RpeWJzUVprdmIxWFZDMG9XLUxPeUdTci1xYjY0dENHMWJuLWdHZlMycm5IVWRGUVRLaVlsUlF0Mlp5bHprSHZIcFJFVFNBQlczeTdmZng5Nkc0YUx5clVfUE1HeDcwaW9rbWZWcEZ0bUxxc25BZmd2RVpBMlBLd29ULWxhX0RZUlRMdHdlYUpwdVFsdllIRkJDMmQ1VkFaQUpwYXAzczI0R25QUnR4WnFTTXIxeDBzZzQ3OE5GMA?oc=5",
-   "khongPT": false,
-   "khoa": [
-    "tóc"
-   ]
-  },
-  {
-   "d": "2026-11-21",
-   "src": "Kênh 14 · Làm đẹp & Thời trang",
-   "hang": "Việt Nam",
-   "g": "vn",
-   "imp": "thap",
-   "t": "Lý Nhược Đồng tiết lộ bí quyết chăm tóc ít người để ý: Gội đầu xong đừng chỉ sấy khô, còn một việc đáng làm",
-   "s": "Sở hữu mái tóc dày, đen mượt đáng ngưỡng mộ, Lý Nhược Đồng gây chú ý khi chia sẻ thói quen chăm sóc da đầu sau mỗi lần gội.",
-   "w": "Tin trong nước. Liên quan tới tóc, gội đầu, da đầu. Gợi ý content sẽ có sau lần chạy phân tích tới.",
-   "u": "https://kenh14.vn/ly-nhuoc-dong-tiet-lo-bi-quyet-cham-toc-it-nguoi-de-y-goi-dau-xong-dung-chi-say-kho-con-mot-viec-dang-lam-215261121113149011.chn",
-   "khongPT": false,
-   "khoa": [
-    "tóc",
-    "gội đầu",
-    "da đầu"
    ]
   }
  ]
